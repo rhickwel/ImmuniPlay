@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: bb39a666a3c36834cb4024040930491b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3514077192885340412
+    second: Pneumonia_0
+  - first:
+      213: -4960827261204854238
+    second: Pneumonia_1
+  - first:
+      213: 5119916149853877659
+    second: Pneumonia_2
+  - first:
+      213: 4951989676268393739
+    second: Pneumonia_3
+  - first:
+      213: 1344062216378614416
+    second: Pneumonia_4
+  - first:
+      213: 6628488434449231931
+    second: Pneumonia_5
+  - first:
+      213: 7921230043641941289
+    second: Pneumonia_6
+  - first:
+      213: 3869427507036404757
+    second: Pneumonia_7
+  - first:
+      213: -1161217599625636258
+    second: Pneumonia_8
+  - first:
+      213: 7654116150242638777
+    second: Pneumonia_9
+  - first:
+      213: 2346837603849680635
+    second: Pneumonia_10
+  - first:
+      213: -7546696413676774419
+    second: Pneumonia_11
+  - first:
+      213: 2347735889124813879
+    second: Pneumonia_12
+  - first:
+      213: -3648184372874154173
+    second: Pneumonia_13
+  - first:
+      213: -3211630798135241891
+    second: Pneumonia_14
+  - first:
+      213: 1741058403598088332
+    second: Pneumonia_15
+  - first:
+      213: 8283647008122481693
+    second: Pneumonia_16
+  - first:
+      213: 1121460419465153150
+    second: Pneumonia_17
+  - first:
+      213: 6236305743349067971
+    second: Pneumonia_18
+  - first:
+      213: -8734867500392620641
+    second: Pneumonia_19
+  - first:
+      213: -2571677486360430303
+    second: Pneumonia_20
+  - first:
+      213: -7447164871477315427
+    second: Pneumonia_21
+  - first:
+      213: -7119553199231782423
+    second: Pneumonia_22
+  - first:
+      213: 5347684580430853453
+    second: Pneumonia_23
+  - first:
+      213: 8793160064975826006
+    second: Pneumonia_24
+  - first:
+      213: 2160704981343653061
+    second: Pneumonia_25
+  - first:
+      213: -8621315944171766369
+    second: Pneumonia_26
+  - first:
+      213: -2998664201162304
+    second: Pneumonia_27
+  - first:
+      213: 7167219979689635392
+    second: Pneumonia_28
+  - first:
+      213: 1195815011995469747
+    second: Pneumonia_29
+  - first:
+      213: 7346188913040218685
+    second: Pneumonia_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pneumonia_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1221
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40774c4596d7b3fc0800000000000000
+      internalID: -3514077192885340412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_1
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 755
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a8fc7b3e9972bb0800000000000000
+      internalID: -4960827261204854238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 692
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9573df9c989d0740800000000000000
+      internalID: 5119916149853877659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_3
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 624
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b051161bf5009b440800000000000000
+      internalID: 4951989676268393739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_4
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 602
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0928543f67117a210800000000000000
+      internalID: 1344062216378614416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_5
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 590
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30b125ac1f1dfb50800000000000000
+      internalID: 6628488434449231931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_6
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 578
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d0e6791ccdded60800000000000000
+      internalID: 7921230043641941289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_7
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 578
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cb70901d7f2b530800000000000000
+      internalID: 3869427507036404757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_8
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 570
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56d16bdeb682efe0800000000000000
+      internalID: -1161217599625636258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_9
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 532
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbfaccd512e83a60800000000000000
+      internalID: 7654116150242638777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_10
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 519
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf63dfadd54a19020800000000000000
+      internalID: 2346837603849680635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_11
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 529
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debd41b889fb44790800000000000000
+      internalID: -7546696413676774419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_12
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 503
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c68b13a55d49020800000000000000
+      internalID: 2347735889124813879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_13
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 439
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f64bb44ab0f5dc0800000000000000
+      internalID: -3648184372874154173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_14
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 489
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53d1771ecefd63d0800000000000000
+      internalID: -3211630798135241891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_15
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 481
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c883cafb46b792810800000000000000
+      internalID: 1741058403598088332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_16
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 481
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c2ed3b01d65f270800000000000000
+      internalID: 8283647008122481693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_17
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 462
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a81eb4f4a309f00800000000000000
+      internalID: 1121460419465153150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 258
+        width: 121
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0bc0f380fcb8650800000000000000
+      internalID: 6236305743349067971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_19
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 306
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d5ef6a94487c680800000000000000
+      internalID: -8734867500392620641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_20
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 383
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129fd9493f09f4cd0800000000000000
+      internalID: -2571677486360430303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_21
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 210
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98b3d3910b56a890800000000000000
+      internalID: -7447164871477315427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_22
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 226
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e13b481614423d90800000000000000
+      internalID: -7119553199231782423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_23
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 142
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d453a6beacac63a40800000000000000
+      internalID: 5347684580430853453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_24
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 154
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ce80ead74970a70800000000000000
+      internalID: 8793160064975826006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_25
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 36
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccc76d8bbd5cfd10800000000000000
+      internalID: 2160704981343653061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_26
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 57
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9dfa3393deea5880800000000000000
+      internalID: -8621315944171766369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_27
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 40
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c13d751bb855fff0800000000000000
+      internalID: -2998664201162304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04eab741994177360800000000000000
+      internalID: 7167219979689635392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_29
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 18
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7c11fea63689010800000000000000
+      internalID: 1195815011995469747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pneumonia_30
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 0
+        width: 41
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3adca605e7e2f560800000000000000
+      internalID: 7346188913040218685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pneumonia_0: -3514077192885340412
+      Pneumonia_1: -4960827261204854238
+      Pneumonia_10: 2346837603849680635
+      Pneumonia_11: -7546696413676774419
+      Pneumonia_12: 2347735889124813879
+      Pneumonia_13: -3648184372874154173
+      Pneumonia_14: -3211630798135241891
+      Pneumonia_15: 1741058403598088332
+      Pneumonia_16: 8283647008122481693
+      Pneumonia_17: 1121460419465153150
+      Pneumonia_18: 6236305743349067971
+      Pneumonia_19: -8734867500392620641
+      Pneumonia_2: 5119916149853877659
+      Pneumonia_20: -2571677486360430303
+      Pneumonia_21: -7447164871477315427
+      Pneumonia_22: -7119553199231782423
+      Pneumonia_23: 5347684580430853453
+      Pneumonia_24: 8793160064975826006
+      Pneumonia_25: 2160704981343653061
+      Pneumonia_26: -8621315944171766369
+      Pneumonia_27: -2998664201162304
+      Pneumonia_28: 7167219979689635392
+      Pneumonia_29: 1195815011995469747
+      Pneumonia_3: 4951989676268393739
+      Pneumonia_30: 7346188913040218685
+      Pneumonia_4: 1344062216378614416
+      Pneumonia_5: 6628488434449231931
+      Pneumonia_6: 7921230043641941289
+      Pneumonia_7: 3869427507036404757
+      Pneumonia_8: -1161217599625636258
+      Pneumonia_9: 7654116150242638777
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

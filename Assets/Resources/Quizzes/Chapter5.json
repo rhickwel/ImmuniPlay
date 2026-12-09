@@ -1,0 +1,571 @@
+{
+  "chapterID": 5,
+  "title": "Chapter 5",
+  "titleTagalog": "Kabanata 5",
+  "subtitle": "Learn about the MMR vaccine.",
+  "subtitleTagalog": "Alamin ang tungkol sa bakunang MMR.",
+  "introCharacterPrefab": "Chapter5_Character_Intro",
+  "questions": [
+    {
+      "question": "What does MMR stand for?",
+      "questionTagalog": "Ano ang ibig sabihin ng MMR?",
+      "answers": [
+        {
+          "text": "Measles, Mumps, and Rubella",
+          "textTagalog": "Measles, Mumps, at Rubella",
+          "isCorrect": true
+        },
+        {
+          "text": "Malaria, Measles, and Rotavirus",
+          "textTagalog": "Malaria, Measles, at Rotavirus",
+          "isCorrect": false
+        },
+        {
+          "text": "Mumps, Meningitis, and Rubella",
+          "textTagalog": "Mumps, Meningitis, at Rubella",
+          "isCorrect": false
+        },
+        {
+          "text": "Measles, Malaria, and Respiratory Disease",
+          "textTagalog": "Measles, Malaria, at Respiratory Disease",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "MMR protects against Measles, Mumps, and Rubella.",
+      "explanationTagalog": "Pinoprotektahan ng MMR laban sa Measles, Mumps, at Rubella."
+    },
+    {
+      "question": "What does the MMR vaccine prevent?",
+      "questionTagalog": "Anong mga sakit ang pinipigilan ng MMR?",
+      "answers": [
+        {
+          "text": "Measles, Mumps, and Rubella",
+          "textTagalog": "Measles, Mumps, at Rubella",
+          "isCorrect": true
+        },
+        {
+          "text": "Fever, cough, and colds",
+          "textTagalog": "Lagnat, ubo, at sipon",
+          "isCorrect": false
+        },
+        {
+          "text": "All childhood infections",
+          "textTagalog": "Lahat ng impeksyon sa bata",
+          "isCorrect": false
+        },
+        {
+          "text": "Existing measles infection",
+          "textTagalog": "Kasalukuyang impeksyon ng Measles",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "MMR helps the immune system protect against three viral diseases.",
+      "explanationTagalog": "Tinutulungan ng MMR ang immune system na protektahan ang katawan laban sa tatlong sakit."
+    },
+    {
+      "question": "What is a common measles symptom?",
+      "questionTagalog": "Ano ang karaniwang sintomas ng Measles?",
+      "answers": [
+        {
+          "text": "Rash and fever",
+          "textTagalog": "Rash at lagnat",
+          "isCorrect": true
+        },
+        {
+          "text": "Swollen joints",
+          "textTagalog": "Namamagang kasukasuan",
+          "isCorrect": false
+        },
+        {
+          "text": "Yellow teeth",
+          "textTagalog": "Nanilaw na ngipin",
+          "isCorrect": false
+        },
+        {
+          "text": "Hair loss",
+          "textTagalog": "Pagkalagas ng buhok",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Measles commonly causes fever and a red rash, along with cough and watery eyes.",
+      "explanationTagalog": "Karaniwang nagdudulot ang Measles ng lagnat, pulang rash, ubo, at watery eyes."
+    },
+    {
+      "question": "How does measles spread?",
+      "questionTagalog": "Paano kumakalat ang Measles?",
+      "answers": [
+        {
+          "text": "Through infected air",
+          "textTagalog": "Sa hangin na may virus",
+          "isCorrect": true
+        },
+        {
+          "text": "Through mosquito bites",
+          "textTagalog": "Sa kagat ng lamok",
+          "isCorrect": false
+        },
+        {
+          "text": "Through sugary food",
+          "textTagalog": "Sa matatamis na pagkain",
+          "isCorrect": false
+        },
+        {
+          "text": "Through clean clothes",
+          "textTagalog": "Sa malinis na damit",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Measles spreads through the air when an infected person coughs, sneezes, or breathes.",
+      "explanationTagalog": "Kumakalat ang Measles sa hangin kapag umuubo, bumabahing, o humihinga ang may impeksyon."
+    },
+    {
+      "question": "What serious problems can measles cause?",
+      "questionTagalog": "Anong malubhang komplikasyon ang maaaring dulot ng Measles?",
+      "answers": [
+        {
+          "text": "Pneumonia and brain inflammation",
+          "textTagalog": "Pneumonia at pamamaga ng utak",
+          "isCorrect": true
+        },
+        {
+          "text": "Tooth decay",
+          "textTagalog": "Pagkabulok ng ngipin",
+          "isCorrect": false
+        },
+        {
+          "text": "Hair loss",
+          "textTagalog": "Pagkalagas ng buhok",
+          "isCorrect": false
+        },
+        {
+          "text": "Dry skin",
+          "textTagalog": "Tuyong balat",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Measles can cause pneumonia and encephalitis, or brain inflammation.",
+      "explanationTagalog": "Maaaring magdulot ang Measles ng pneumonia at encephalitis o pamamaga ng utak."
+    },
+    {
+      "question": "What is a common mumps symptom?",
+      "questionTagalog": "Ano ang karaniwang sintomas ng Mumps?",
+      "answers": [
+        {
+          "text": "Swollen cheeks and jaw",
+          "textTagalog": "Pamamaga ng pisngi at panga",
+          "isCorrect": true
+        },
+        {
+          "text": "Body rash",
+          "textTagalog": "Rash sa katawan",
+          "isCorrect": false
+        },
+        {
+          "text": "Yellow skin",
+          "textTagalog": "Paninilaw ng balat",
+          "isCorrect": false
+        },
+        {
+          "text": "Discolored teeth",
+          "textTagalog": "Pagbabago ng kulay ng ngipin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mumps causes painful swelling near the cheeks and jaw.",
+      "explanationTagalog": "Nagdudulot ang Mumps ng masakit na pamamaga sa pisngi at panga."
+    },
+    {
+      "question": "What complication can mumps cause?",
+      "questionTagalog": "Anong komplikasyon ang maaaring dulot ng Mumps?",
+      "answers": [
+        {
+          "text": "Meningitis and brain inflammation",
+          "textTagalog": "Meningitis at pamamaga ng utak",
+          "isCorrect": true
+        },
+        {
+          "text": "Tooth decay",
+          "textTagalog": "Pagkabulok ng ngipin",
+          "isCorrect": false
+        },
+        {
+          "text": "Pneumonia in everyone",
+          "textTagalog": "Pneumonia sa lahat",
+          "isCorrect": false
+        },
+        {
+          "text": "Skin discoloration",
+          "textTagalog": "Pagbabago ng kulay ng balat",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mumps can sometimes cause meningitis or encephalitis.",
+      "explanationTagalog": "Minsan, maaaring magdulot ang Mumps ng meningitis o encephalitis."
+    },
+    {
+      "question": "What is a rubella symptom?",
+      "questionTagalog": "Ano ang sintomas ng Rubella?",
+      "answers": [
+        {
+          "text": "Mild rash and swollen lymph nodes",
+          "textTagalog": "Banayad na rash at namamagang lymph nodes",
+          "isCorrect": true
+        },
+        {
+          "text": "Severe jaw swelling",
+          "textTagalog": "Malubhang pamamaga ng panga",
+          "isCorrect": false
+        },
+        {
+          "text": "Permanent paralysis",
+          "textTagalog": "Permanenteng paralisis",
+          "isCorrect": false
+        },
+        {
+          "text": "Severe coughing",
+          "textTagalog": "Matinding pag-ubo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Rubella may cause a mild rash, fever, and swollen lymph nodes.",
+      "explanationTagalog": "Maaaring magdulot ang Rubella ng banayad na rash, lagnat, at pamamaga ng lymph nodes."
+    },
+    {
+      "question": "Why is rubella dangerous during pregnancy?",
+      "questionTagalog": "Bakit mapanganib ang Rubella sa pagbubuntis?",
+      "answers": [
+        {
+          "text": "It can cause birth defects",
+          "textTagalog": "Maaari itong magdulot ng birth defects",
+          "isCorrect": true
+        },
+        {
+          "text": "It always causes early birth",
+          "textTagalog": "Laging nagdudulot ito ng maagang panganganak",
+          "isCorrect": false
+        },
+        {
+          "text": "It affects only the mother's skin",
+          "textTagalog": "Balat lamang ng ina ang naaapektuhan",
+          "isCorrect": false
+        },
+        {
+          "text": "It makes the baby grow faster",
+          "textTagalog": "Pinapabilis nito ang paglaki ng sanggol",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Rubella during pregnancy can cause serious birth defects, including hearing, heart, and vision problems.",
+      "explanationTagalog": "Maaaring magdulot ang Rubella sa pagbubuntis ng birth defects, tulad ng problema sa pandinig, puso, at paningin."
+    },
+    {
+      "question": "Can measles spread before the rash?",
+      "questionTagalog": "Maaari bang kumalat ang Measles bago lumabas ang rash?",
+      "answers": [
+        {
+          "text": "Yes, even before the rash appears",
+          "textTagalog": "Oo, kahit bago lumabas ang rash",
+          "isCorrect": true
+        },
+        {
+          "text": "No, only after the rash is gone",
+          "textTagalog": "Hindi, kapag nawala na ang rash",
+          "isCorrect": false
+        },
+        {
+          "text": "Only through skin contact",
+          "textTagalog": "Sa pagdikit ng balat lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "Through mosquito bites",
+          "textTagalog": "Sa kagat ng lamok",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Measles can spread before the rash appears, making it highly contagious.",
+      "explanationTagalog": "Maaaring kumalat ang Measles bago lumabas ang rash kaya madali itong makahawa."
+    },
+    {
+      "question": "What is herd immunity?",
+      "questionTagalog": "Ano ang herd immunity?",
+      "answers": [
+        {
+          "text": "Enough people are immune to slow disease spread",
+          "textTagalog": "Maraming immune kaya bumabagal ang pagkalat ng sakit",
+          "isCorrect": true
+        },
+        {
+          "text": "Everyone takes medicine",
+          "textTagalog": "Lahat ay umiinom ng gamot",
+          "isCorrect": false
+        },
+        {
+          "text": "Only children are protected",
+          "textTagalog": "Mga bata lamang ang protektado",
+          "isCorrect": false
+        },
+        {
+          "text": "Everyone is immune to all diseases",
+          "textTagalog": "Immune ang lahat sa lahat ng sakit",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Herd immunity occurs when enough people are immune, making disease spread less likely.",
+      "explanationTagalog": "Nangyayari ang herd immunity kapag maraming immune kaya mas mahirap kumalat ang sakit."
+    },
+    {
+      "question": "How does vaccination help herd immunity?",
+      "questionTagalog": "Paano nakakatulong ang bakuna sa herd immunity?",
+      "answers": [
+        {
+          "text": "More people become protected",
+          "textTagalog": "Mas maraming napoprotektahan",
+          "isCorrect": true
+        },
+        {
+          "text": "Viruses disappear instantly",
+          "textTagalog": "Agad nawawala ang virus",
+          "isCorrect": false
+        },
+        {
+          "text": "People stop meeting",
+          "textTagalog": "Hindi na nagkikita ang mga tao",
+          "isCorrect": false
+        },
+        {
+          "text": "Only sick people are protected",
+          "textTagalog": "Mga may sakit lamang ang protektado",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccination increases the number of protected people and helps reduce disease spread.",
+      "explanationTagalog": "Dumarami ang protektadong tao sa pamamagitan ng bakuna kaya nababawasan ang pagkalat ng sakit."
+    },
+    {
+      "question": "Who benefits from herd immunity?",
+      "questionTagalog": "Sino ang nakikinabang sa herd immunity?",
+      "answers": [
+        {
+          "text": "Babies and those unable to get vaccines",
+          "textTagalog": "Mga sanggol at hindi maaaring magpabakuna",
+          "isCorrect": true
+        },
+        {
+          "text": "Only those who had measles",
+          "textTagalog": "Mga nagka-Measles lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "Only active adults",
+          "textTagalog": "Mga aktibong adult lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "Only fully vaccinated people",
+          "textTagalog": "Mga kumpletong nabakunahan lamang",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Herd immunity can help protect babies and people who cannot receive certain vaccines.",
+      "explanationTagalog": "Nakakatulong ang herd immunity na protektahan ang mga sanggol at hindi maaaring magpabakuna."
+    },
+    {
+      "question": "Why is herd immunity important for measles?",
+      "questionTagalog": "Bakit mahalaga ang herd immunity laban sa Measles?",
+      "answers": [
+        {
+          "text": "Measles spreads very easily",
+          "textTagalog": "Madaling kumalat ang Measles",
+          "isCorrect": true
+        },
+        {
+          "text": "It spreads through food",
+          "textTagalog": "Kumakalat ito sa pagkain",
+          "isCorrect": false
+        },
+        {
+          "text": "Vaccinated people cannot get it",
+          "textTagalog": "Hindi nagkakaroon nito ang nabakunahan",
+          "textTagalog": "Hindi nagkakaroon nito ang nabakunahan",
+          "isCorrect": false
+        },
+        {
+          "text": "Measles is not contagious",
+          "textTagalog": "Hindi nakakahawa ang Measles",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Measles spreads easily. High vaccination rates help protect the community.",
+      "explanationTagalog": "Madaling kumalat ang Measles. Nakakatulong ang maraming nabakunahan para protektahan ang komunidad."
+    },
+    {
+      "question": "Should a parent skip vaccines because others are vaccinated?",
+      "questionTagalog": "Dapat bang laktawan ang bakuna dahil nabakunahan ang iba?",
+      "answers": [
+        {
+          "text": "Yes, herd immunity is enough",
+          "textTagalog": "Oo, sapat na ang herd immunity",
+          "isCorrect": false
+        },
+        {
+          "text": "No, each eligible child needs protection",
+          "textTagalog": "Hindi, kailangan ding protektahan ang bawat bata",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, vaccinated children protect everyone",
+          "textTagalog": "Oo, protektado ng nabakunahan ang lahat",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, outbreaks never return",
+          "textTagalog": "Oo, hindi na bumabalik ang outbreak",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Herd immunity does not replace vaccination. Eligible children should still receive their recommended doses.",
+      "explanationTagalog": "Hindi kapalit ng bakuna ang herd immunity. Dapat pa ring tumanggap ng bakuna ang mga batang maaari."
+    },
+    {
+      "question": "Is one MMR dose enough?",
+      "questionTagalog": "Sapat na ba ang isang dose ng MMR?",
+      "answers": [
+        {
+          "text": "Yes, it always gives full protection",
+          "textTagalog": "Oo, nagbibigay ito ng kumpletong proteksyon",
+          "isCorrect": false
+        },
+        {
+          "text": "No, complete the recommended doses",
+          "textTagalog": "Hindi, kumpletuhin ang mga inirerekomendang dose",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, the second dose is for adults",
+          "textTagalog": "Oo, para sa adult ang ikalawang dose",
+          "isCorrect": false
+        },
+        {
+          "text": "No, the second dose treats measles",
+          "textTagalog": "Hindi, ginagamot ng ikalawang dose ang Measles",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Completing the recommended doses helps protect children who may not develop enough immunity after the first dose.",
+      "explanationTagalog": "Ang pagkumpleto ng mga dose ay tumutulong na protektahan ang mga batang hindi nagkaroon ng sapat na immunity sa unang dose."
+    },
+    {
+      "question": "What if your baby has a mild fever after MMR?",
+      "questionTagalog": "Paano kung magkaroon ng banayad na lagnat pagkatapos ng MMR?",
+      "answers": [
+        {
+          "text": "It can be a temporary side effect",
+          "textTagalog": "Maaari itong pansamantalang side effect",
+          "isCorrect": true
+        },
+        {
+          "text": "It means permanent damage",
+          "textTagalog": "Ibig sabihin ay permanenteng pinsala",
+          "isCorrect": false
+        },
+        {
+          "text": "It is definitely measles",
+          "textTagalog": "Siguradong Measles ito",
+          "isCorrect": false
+        },
+        {
+          "text": "The vaccine failed",
+          "textTagalog": "Hindi gumana ang bakuna",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mild fever can occur after MMR. Monitor your baby and seek medical advice if concerned.",
+      "explanationTagalog": "Maaaring magkaroon ng banayad na lagnat pagkatapos ng MMR. Bantayan ang sanggol at kumonsulta kung nag-aalala."
+    },
+    {
+      "question": "Can vaccinated children still get measles?",
+      "questionTagalog": "Maaari pa bang magka-Measles ang nabakunahan?",
+      "answers": [
+        {
+          "text": "Yes, but vaccination lowers the risk",
+          "textTagalog": "Oo, pero binabawasan ng bakuna ang panganib",
+          "isCorrect": true
+        },
+        {
+          "text": "No, it is impossible",
+          "textTagalog": "Hindi, imposible ito",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, MMR causes measles",
+          "textTagalog": "Oo, MMR ang sanhi ng Measles",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, it makes measles worse",
+          "textTagalog": "Oo, pinapalala nito ang Measles",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines are not 100% effective, but MMR greatly lowers the risk of measles and its complications.",
+      "explanationTagalog": "Hindi 100% ang bisa ng bakuna, pero malaking tulong ang MMR para mabawasan ang Measles at komplikasyon nito."
+    },
+    {
+      "question": "Why is a balanced diet important for babies?",
+      "questionTagalog": "Bakit mahalaga ang balanseng pagkain sa sanggol?",
+      "answers": [
+        {
+          "text": "For growth and development",
+          "textTagalog": "Para sa paglaki at development",
+          "isCorrect": true
+        },
+        {
+          "text": "To replace vaccines",
+          "textTagalog": "Para palitan ang bakuna",
+          "isCorrect": false
+        },
+        {
+          "text": "To prevent all infections",
+          "textTagalog": "Para maiwasan ang lahat ng impeksyon",
+          "isCorrect": false
+        },
+        {
+          "text": "To skip checkups",
+          "textTagalog": "Para hindi na magpa-checkup",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Nutritious food supports growth and health, but it does not replace vaccination.",
+      "explanationTagalog": "Nakakatulong ang masustansyang pagkain sa paglaki at kalusugan, pero hindi nito pinapalitan ang bakuna."
+    },
+    {
+      "question": "What should a 6-month-old baby start eating?",
+      "questionTagalog": "Ano ang dapat simulang kainin ng 6-month-old na sanggol?",
+      "answers": [
+        {
+          "text": "Complementary foods and continued breastfeeding",
+          "textTagalog": "Karagdagang pagkain habang patuloy ang breastfeeding",
+          "isCorrect": true
+        },
+        {
+          "text": "Stop breastfeeding",
+          "textTagalog": "Itigil ang breastfeeding",
+          "isCorrect": false
+        },
+        {
+          "text": "Fruit juice only",
+          "textTagalog": "Fruit juice lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "Rice only",
+          "textTagalog": "Kanin lamang",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "At around 6 months, introduce nutritious complementary foods while continuing breastfeeding.",
+      "explanationTagalog": "Sa edad na 6 na buwan, simulan ang masustansyang karagdagang pagkain habang patuloy ang breastfeeding."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "chapterID": 1,
+  "title": "Chapter 1",
+  "titleTagalog": "Kabanata 1",
+  "subtitle": "Learn about prenatal care, nutrition, and EPI.",
+  "subtitleTagalog": "Alamin ang tungkol sa pangangalaga sa pagbubuntis, nutrisyon, at EPI.",
+  "introCharacterPrefab": "Chapter1_Character_Intro",
+  "questions": [
+    {
+      "question": "What does EPI stand for?",
+      "questionTagalog": "Ano ang ibig sabihin ng EPI?",
+      "answers": [
+        {
+          "text": "Expanded Program on Immunization",
+          "textTagalog": "Expanded Program on Immunization",
+          "isCorrect": true
+        },
+        {
+          "text": "Essential Program for Infants",
+          "textTagalog": "Essential Program for Infants",
+          "isCorrect": false
+        },
+        {
+          "text": "Early Protection Initiative",
+          "textTagalog": "Early Protection Initiative",
+          "isCorrect": false
+        },
+        {
+          "text": "Emergency Program for Immunity",
+          "textTagalog": "Emergency Program for Immunity",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "EPI helps protect children from vaccine-preventable diseases.",
+      "explanationTagalog": "Tumutulong ang EPI na protektahan ang mga bata sa mga sakit na maiiwasan ng bakuna."
+    },
+    {
+      "question": "What is a vaccine?",
+      "questionTagalog": "Ano ang bakuna?",
+      "answers": [
+        {
+          "text": "Protection against specific diseases",
+          "textTagalog": "Proteksyon laban sa ilang sakit",
+          "isCorrect": true
+        },
+        {
+          "text": "A vitamin for growth",
+          "textTagalog": "Bitamina para sa paglaki",
+          "isCorrect": false
+        },
+        {
+          "text": "Medicine for every illness",
+          "textTagalog": "Gamot para sa lahat ng sakit",
+          "isCorrect": false
+        },
+        {
+          "text": "Food supplement",
+          "textTagalog": "Food supplement",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines help the body fight specific diseases.",
+      "explanationTagalog": "Tinutulungan ng mga bakuna ang katawan na labanan ang ilang sakit."
+    },
+    {
+      "question": "What is prenatal care?",
+      "questionTagalog": "Ano ang prenatal care?",
+      "answers": [
+        {
+          "text": "Checkups during pregnancy",
+          "textTagalog": "Mga checkup habang buntis",
+          "isCorrect": true
+        },
+        {
+          "text": "Care after childbirth",
+          "textTagalog": "Pangangalaga pagkatapos manganak",
+          "isCorrect": false
+        },
+        {
+          "text": "Baby feeding",
+          "textTagalog": "Pagpapakain sa sanggol",
+          "isCorrect": false
+        },
+        {
+          "text": "Daily exercise",
+          "textTagalog": "Pang-araw-araw na ehersisyo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Prenatal care monitors the health of the mother and baby during pregnancy.",
+      "explanationTagalog": "Sinusubaybayan ng prenatal care ang kalusugan ng ina at sanggol habang buntis."
+    },
+    {
+      "question": "What is a balanced diet?",
+      "questionTagalog": "Ano ang balanseng pagkain?",
+      "answers": [
+        {
+          "text": "Different nutritious food groups",
+          "textTagalog": "Iba't ibang masustansyang pagkain",
+          "isCorrect": true
+        },
+        {
+          "text": "Mostly sweets",
+          "textTagalog": "Karamihan ay matatamis",
+          "isCorrect": false
+        },
+        {
+          "text": "Only vegetables",
+          "textTagalog": "Gulay lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "Only rice",
+          "textTagalog": "Kanin lamang",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A balanced diet provides nutrients needed by the mother and baby.",
+      "explanationTagalog": "Nagbibigay ang balanseng pagkain ng mga sustansyang kailangan ng ina at sanggol."
+    },
+    {
+      "question": "Why should pregnant women avoid smoking and alcohol?",
+      "questionTagalog": "Bakit dapat iwasan ang sigarilyo at alak habang buntis?",
+      "answers": [
+        {
+          "text": "They can harm the baby",
+          "textTagalog": "Maaari itong makasama sa sanggol",
+          "isCorrect": true
+        },
+        {
+          "text": "They help the baby grow",
+          "textTagalog": "Nakakatulong ito sa paglaki ng sanggol",
+          "isCorrect": false
+        },
+        {
+          "text": "They provide nutrients",
+          "textTagalog": "Nagbibigay ito ng sustansya",
+          "isCorrect": false
+        },
+        {
+          "text": "They improve pregnancy",
+          "textTagalog": "Pinapabuti nito ang pagbubuntis",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Smoking and alcohol can harm the baby's development.",
+      "explanationTagalog": "Maaaring makasama sa paglaki at development ng sanggol ang sigarilyo at alak."
+    }
+  ]
+}

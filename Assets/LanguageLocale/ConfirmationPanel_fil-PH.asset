@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ConfirmationPanel_fil-PH
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fil-PH
+  m_SharedData: {fileID: 11400000, guid: 794770c3c91ec9243b9f9f98b61cb065, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 169319596032
+    m_Localized: SIGURADO KA?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 258679242752
+    m_Localized: Sigurado ka bang laktawan ang natitirang mga diyalogo at magpatuloy
+      sa susunod na gawain?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 473104646144
+    m_Localized: HINDI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 541828317184
+    m_Localized: I-SKIP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57165578240000
+    m_Localized: I-SKIP ANG PROGRESO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57724699934720
+    m_Localized: Sigurado ka bang i-reset ang game progress mo? Mabubura ang lahat
+      ng chapters, quiz scores, impormasyon ng baby, at immunization records.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57910574710784
+    m_Localized: I-reset ang progreso ng laro?
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

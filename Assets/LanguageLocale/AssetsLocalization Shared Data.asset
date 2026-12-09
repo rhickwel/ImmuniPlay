@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: AssetsLocalization Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: AssetsLocalization
+  m_TableCollectionNameGuidString: a0d23758aae7f95488f4e310348a62a5
+  m_Entries:
+  - m_Id: 309459681280
+    m_Key: ch1_intro_page1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 557485654016
+    m_Key: ch1_intro_page2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582617923584
+    m_Key: ch1_intro_page3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5426820939776
+    m_Key: ob_page1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5445166825472
+    m_Key: ob_page2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5468252274688
+    m_Key: ob_page3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5487143419904
+    m_Key: ob_page4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5508601479168
+    m_Key: ob_page5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8783044280320
+    m_Key: second_tri_page1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8836244832256
+    m_Key: second_tri_page2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8861611982848
+    m_Key: second_tri_page3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8887595696128
+    m_Key: second_tri_page4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8913587798016
+    m_Key: second_tri_page5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9082458865664
+    m_Key: second_tri_page6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1155357820583936
+    m_Key: bad_ending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1155496379416576
+    m_Key: good_ending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1992875625414656
+    m_Key: epi_card
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items:
+    - rid: 4121780509511254017
+  m_KeyGenerator:
+    rid: 4121780509511254016
+  references:
+    version: 2
+    RefIds:
+    - rid: 4121780509511254016
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795649891775
+    - rid: 4121780509511254017
+      type: {class: AssetTypeMetadata, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        - m_KeyId: 309459681280
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 557485654016
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 582617923584
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 5426820939776
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 5445166825472
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 5468252274688
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 5487143419904
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 5508601479168
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 8783044280320
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 8836244832256
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 8861611982848
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 8887595696128
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 8913587798016
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 9082458865664
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 1155357820583936
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 1155496379416576
+          m_TableCodes:
+          - en
+          - fil-PH
+        - m_KeyId: 1992875625414656
+          m_TableCodes:
+          - en
+          - fil-PH
+        m_TypeString: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null

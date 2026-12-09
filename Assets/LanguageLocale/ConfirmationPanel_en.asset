@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ConfirmationPanel_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 794770c3c91ec9243b9f9f98b61cb065, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 169319596032
+    m_Localized: ARE YOU SURE?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 258679242752
+    m_Localized: Are you sure you want to skip the remaining dialogues and proceed
+      to the next activity?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 473104646144
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 541828317184
+    m_Localized: SKIP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57165578240000
+    m_Localized: SKIP PROGRESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57724699934720
+    m_Localized: Are you sure you want to reset your game progress? All chapters,
+      quiz scores, baby information, and immunization records will be erased.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57910574710784
+    m_Localized: Reset Game Progress?
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

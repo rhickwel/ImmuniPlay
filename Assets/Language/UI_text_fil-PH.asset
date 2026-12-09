@@ -1,0 +1,355 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_text_fil-PH
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fil-PH
+  m_SharedData: {fileID: 11400000, guid: 5aa18dcaab423154cb316ee8fef7909a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 48681035776000
+    m_Localized: MGA SETTING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52364444188672
+    m_Localized: Musika
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52428101140480
+    m_Localized: Salita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53043200016384
+    m_Localized: 'Wika:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53822770135040
+    m_Localized: SIMULAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53887941230592
+    m_Localized: ITIGIL ANG LARO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10720480377700352
+    m_Localized: MGA TAUHAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721007471689728
+    m_Localized: MGA KABANATA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721212120170496
+    m_Localized: Kabanata 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721379623895040
+    m_Localized: (Pagalaga sa Buntis)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722361464324096
+    m_Localized: Kabanata 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722418066456576
+    m_Localized: (Bakuna sa Kapanganakan)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722881285390336
+    m_Localized: Kabanata 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722932267155456
+    m_Localized: (Mito at Katotohanan)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10723654803128320
+    m_Localized: Kabanata 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10723726643167232
+    m_Localized: (Mga Linggo 6, 10, at 14)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724233277341696
+    m_Localized: Kabanata 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724848153919488
+    m_Localized: Tapusin ang Kabanata 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724893162995712
+    m_Localized: Upang makilala ang inyong sanggol!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10725953902477312
+    m_Localized: TIGNAN ANG EPI CARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10726391091560448
+    m_Localized: RESULTA NG PAGUSULIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10726851911352320
+    m_Localized: MGA VIDEO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10727790852440064
+    m_Localized: I-RESET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11264652629245952
+    m_Localized: IDENTIDAD NG SANGGOL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265098039164928
+    m_Localized: 'ILAGAY ANG PANGALAN NG SANGGOL:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265479506919424
+    m_Localized: 'Kapanganakan:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265658268155904
+    m_Localized: 'Kasarian:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265772520996864
+    m_Localized: Lalaki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11266821277351936
+    m_Localized: KUMPIRMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11267617876344832
+    m_Localized: IPAGLIBAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11267666433802240
+    m_Localized: IBIGAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11271909236539392
+    m_Localized: KUMPLETO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11274062197948416
+    m_Localized: KABANATA 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11274171639922688
+    m_Localized: ' KABANATA 4'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11277717680685056
+    m_Localized: MGA LINGGO 6, 10, AT 14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11386689507033088
+    m_Localized: PAKI ILAGAY ANG PANGALAN NI BABY BAGO MAGPATULOY.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11387328291143680
+    m_Localized: I-TAP PARA MAGBAKUNA.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391329447444480
+    m_Localized: Nars Ana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391455431753728
+    m_Localized: Aktibo Ngayon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391766095462400
+    m_Localized: MAGPADALA NG MENSAHE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11392057343737856
+    m_Localized: HINDI TOTOO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11392291348152320
+    m_Localized: TOTOO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11393225167994880
+    m_Localized: MITO AT KATOTOHANAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11395239537016832
+    m_Localized: '- - - - - Mito at Katotohanan - - - - -'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396003697262592
+    m_Localized: MGA GAMIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396270907981824
+    m_Localized: Dagdag na Damit ni Baby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396575007604736
+    m_Localized: Lampin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396619114905600
+    m_Localized: Gatas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396834349809664
+    m_Localized: Laruan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11403189445984256
+    m_Localized: IPAGLIBAN ANG BAKUNA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11403633073324032
+    m_Localized: IBIGAY ANG BAKUNA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11404390258442240
+    m_Localized: IPINAGLIBAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11407020481314816
+    m_Localized: Paglalarawan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11577961865805824
+    m_Localized: MAKALIPAS ANG 4 NA LINGGO...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11578617276137472
+    m_Localized: IPAGPALIBAN ANG IKALAWANG DOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11578835585466368
+    m_Localized: ITULOY ANG IKALAWANG DOSE.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11579208475869184
+    m_Localized: HINDI KOMPLETO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11585126374572032
+    m_Localized: IPAGPALIBAN ANG PANGATLONG DOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11585329198530560
+    m_Localized: IBIGAY NA ANG IKATLONG DOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11588425890922496
+    m_Localized: BAKUNANG MMR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11588573945659392
+    m_Localized: KABANATA 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11909564504735744
+    m_Localized: SA ARAW NG SUSUNOD NA CHECKUP...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12108312346361856
+    m_Localized: DUGO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12108359905574912
+    m_Localized: BITUKA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119111001440256
+    m_Localized: MAHUSAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119167268028416
+    m_Localized: Bago ituloy ang kuwento, sasagot muna tayo ng maikling pagsusuri
+      para subukan ang iyong natutunan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119897878036480
+    m_Localized: ULITIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12676673740472320
+    m_Localized: Huling Checkpoint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689635624615936
+    m_Localized: Taluntunin at Kondisyon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689736900280320
+    m_Localized: Pagtanggap sa mga Taluntunin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689961949855744
+    m_Localized: "Sa pagpili ng \u201CSumasang-ayon Ako,\u201D sumasang-ayon kang
+      sundin ang mga Tuntunin at Kondisyon na iyong nabasa at naunawaan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690047824035840
+    m_Localized: Layunin ng Laro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690237595320320
+    m_Localized: Ang ImmuniPlay ay isang larong pang-edukasyon tungkol sa pagbabakuna
+      ng mga bata gamit ang mga kuwento, mini-game, pagsusulit, at interactive na
+      gawain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690449344757760
+    m_Localized: Paalala sa Edukasyon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690608606674944
+    m_Localized: 'Ang impormasyong nasa ImmuniPlay ay para lamang sa edukasyon at
+      kaalaman. Hindi ito kapalit ng payo, diagnosis, o paggamot ng mga propesyonal
+      sa kalusugan. Kumonsulta sa doktor o nars tungkol sa bakuna, iskedyul ng pagbabakuna,
+      at kalusugan ng iyong anak.
+
+
+      Ang lahat ng tauhan, pangalan, at pangyayari
+      sa ImmuniPlay ay kathang-isip lamang. Anumang pagkakahawig sa totoong tao o
+      pangyayari ay hindi sinasadya.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12691100510453760
+    m_Localized: Sumasang-ayon Ako
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12691366009896960
+    m_Localized: Hindi Ako Sumasang-ayon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12693768314290176
+    m_Localized: Nabasa ko at sumasang-ayon ako sa mga tuntunin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12700498465128448
+    m_Localized: SIMULA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12700550902317056
+    m_Localized: HULI
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

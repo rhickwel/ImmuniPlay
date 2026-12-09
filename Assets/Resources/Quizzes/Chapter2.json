@@ -1,0 +1,290 @@
+{
+  "chapterID": 2,
+  "title": "Chapter 2",
+  "titleTagalog": "Kabanata 2",
+  "subtitle": "Learn about BCG and Hepatitis B vaccines.",
+  "subtitleTagalog": "Alamin ang tungkol sa mga bakunang BCG at Hepatitis B.",
+  "introCharacterPrefab": "Chapter2_Character_Intro",
+  "questions": [
+    {
+      "question": "What does BCG protect against?",
+      "questionTagalog": "Anong sakit ang pinoprotektahan ng BCG?",
+      "answers": [
+        {
+          "text": "Tuberculosis (TB)",
+          "textTagalog": "Tuberculosis (TB)",
+          "isCorrect": true
+        },
+        {
+          "text": "Hepatitis B",
+          "textTagalog": "Hepatitis B",
+          "isCorrect": false
+        },
+        {
+          "text": "Polio",
+          "textTagalog": "Polio",
+          "isCorrect": false
+        },
+        {
+          "text": "Measles",
+          "textTagalog": "Tigdas",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "BCG protects babies from severe forms of TB.",
+      "explanationTagalog": "Pinoprotektahan ng BCG ang mga sanggol laban sa malubhang TB."
+    },
+    {
+      "question": "What does the Hepatitis B vaccine protect against?",
+      "questionTagalog": "Anong sakit ang pinoprotektahan ng bakunang Hepatitis B?",
+      "answers": [
+        {
+          "text": "Hepatitis B",
+          "textTagalog": "Hepatitis B",
+          "isCorrect": true
+        },
+        {
+          "text": "Polio",
+          "textTagalog": "Polio",
+          "isCorrect": false
+        },
+        {
+          "text": "Measles",
+          "textTagalog": "Tigdas",
+          "isCorrect": false
+        },
+        {
+          "text": "Tuberculosis (TB)",
+          "textTagalog": "Tuberculosis (TB)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It protects the liver from Hepatitis B infection.",
+      "explanationTagalog": "Pinoprotektahan nito ang atay laban sa Hepatitis B."
+    },
+    {
+      "question": "Why are newborns vaccinated?",
+      "questionTagalog": "Bakit binabakunahan ang mga bagong silang?",
+      "answers": [
+        {
+          "text": "To prevent serious diseases",
+          "textTagalog": "Para maiwasan ang malubhang sakit",
+          "isCorrect": true
+        },
+        {
+          "text": "To grow taller",
+          "textTagalog": "Para tumangkad",
+          "isCorrect": false
+        },
+        {
+          "text": "To replace checkups",
+          "textTagalog": "Para hindi na magpa-checkup",
+          "isCorrect": false
+        },
+        {
+          "text": "To prevent all sickness",
+          "textTagalog": "Para maiwasan ang lahat ng sakit",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines help protect newborns from serious diseases early in life.",
+      "explanationTagalog": "Tumutulong ang mga bakuna na protektahan ang mga sanggol sa malubhang sakit."
+    },
+    {
+      "question": "What is a common TB symptom?",
+      "questionTagalog": "Ano ang karaniwang sintomas ng TB?",
+      "answers": [
+        {
+          "text": "Long-lasting cough",
+          "textTagalog": "Matagal na ubo",
+          "isCorrect": true
+        },
+        {
+          "text": "Yellow skin and eyes",
+          "textTagalog": "Paninilaw ng balat at mata",
+          "isCorrect": false
+        },
+        {
+          "text": "Rashes",
+          "textTagalog": "Pantal",
+          "isCorrect": false
+        },
+        {
+          "text": "Muscle stiffness",
+          "textTagalog": "Paninigas ng kalamnan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "TB may cause a long cough, fever, weight loss, and tiredness.",
+      "explanationTagalog": "Maaaring magdulot ang TB ng matagal na ubo, lagnat, pagbaba ng timbang, at pagkapagod."
+    },
+    {
+      "question": "What is a symptom of Hepatitis B?",
+      "questionTagalog": "Ano ang sintomas ng Hepatitis B?",
+      "answers": [
+        {
+          "text": "Yellow skin or eyes",
+          "textTagalog": "Paninilaw ng balat o mata",
+          "isCorrect": true
+        },
+        {
+          "text": "Stiff muscles",
+          "textTagalog": "Paninigas ng kalamnan",
+          "isCorrect": false
+        },
+        {
+          "text": "Rashes",
+          "textTagalog": "Pantal",
+          "isCorrect": false
+        },
+        {
+          "text": "Whooping cough",
+          "textTagalog": "Pertussis",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Hepatitis B may cause yellow skin or eyes, tiredness, and stomach pain.",
+      "explanationTagalog": "Maaaring magdulot ang Hepatitis B ng paninilaw, pagkapagod, at pananakit ng tiyan."
+    },
+    {
+      "question": "How do vaccines protect us?",
+      "questionTagalog": "Paano tayo pinoprotektahan ng mga bakuna?",
+      "answers": [
+        {
+          "text": "They teach the body to fight germs",
+          "textTagalog": "Tinuturuan ang katawan na labanan ang mikrobyo",
+          "isCorrect": true
+        },
+        {
+          "text": "They remove all germs",
+          "textTagalog": "Inaalis ang lahat ng mikrobyo",
+          "isCorrect": false
+        },
+        {
+          "text": "They prevent every disease",
+          "textTagalog": "Pinipigilan ang lahat ng sakit",
+          "isCorrect": false
+        },
+        {
+          "text": "They replace the immune system",
+          "textTagalog": "Pinapalitan ang immune system",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines train the immune system to recognize and fight specific germs.",
+      "explanationTagalog": "Tinuturuan ng mga bakuna ang immune system na kilalanin at labanan ang ilang mikrobyo."
+    },
+    {
+      "question": "What are antibodies?",
+      "questionTagalog": "Ano ang antibodies?",
+      "answers": [
+        {
+          "text": "Proteins that fight germs",
+          "textTagalog": "Mga protinang lumalaban sa mikrobyo",
+          "isCorrect": true
+        },
+        {
+          "text": "Germs that cause illness",
+          "textTagalog": "Mga mikrobyong nagdudulot ng sakit",
+          "isCorrect": false
+        },
+        {
+          "text": "Cells that carry oxygen",
+          "textTagalog": "Mga selulang nagdadala ng oxygen",
+          "isCorrect": false
+        },
+        {
+          "text": "Vitamins for energy",
+          "textTagalog": "Mga bitamina para sa enerhiya",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Antibodies help the immune system recognize and fight specific germs.",
+      "explanationTagalog": "Tumutulong ang antibodies sa immune system na kilalanin at labanan ang ilang mikrobyo."
+    },
+    {
+      "question": "Why is Hepatitis B given within 24 hours?",
+      "questionTagalog": "Bakit ibinibigay ang Hepatitis B sa loob ng 24 oras?",
+      "answers": [
+        {
+          "text": "To prevent mother-to-baby infection",
+          "textTagalog": "Para maiwasan ang paglipat mula sa ina sa sanggol",
+          "isCorrect": true
+        },
+        {
+          "text": "To prevent TB",
+          "textTagalog": "Para maiwasan ang TB",
+          "isCorrect": false
+        },
+        {
+          "text": "To help the baby sleep",
+          "textTagalog": "Para makatulog nang maayos ang sanggol",
+          "isCorrect": false
+        },
+        {
+          "text": "To prevent all liver diseases",
+          "textTagalog": "Para maiwasan ang lahat ng sakit sa atay",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The birth dose helps prevent Hepatitis B from passing from mother to baby.",
+      "explanationTagalog": "Tumutulong ang birth dose na maiwasan ang paglipat ng Hepatitis B mula sa ina sa sanggol."
+    },
+    {
+      "question": "What happens when the immune system remembers germs?",
+      "questionTagalog": "Ano ang nangyayari kapag naaalala ng immune system ang mikrobyo?",
+      "answers": [
+        {
+          "text": "It fights them faster",
+          "textTagalog": "Mas mabilis itong lumalaban",
+          "isCorrect": true
+        },
+        {
+          "text": "It forgets how to fight",
+          "textTagalog": "Nakakalimutan nitong lumaban",
+          "isCorrect": false
+        },
+        {
+          "text": "It stops making antibodies",
+          "textTagalog": "Tumigil ito sa paggawa ng antibodies",
+          "isCorrect": false
+        },
+        {
+          "text": "It cannot fight other germs",
+          "textTagalog": "Hindi na ito kayang lumaban sa ibang mikrobyo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Immune memory helps the body respond faster when it encounters the same germ again.",
+      "explanationTagalog": "Tinutulungan ng immune memory ang katawan na mas mabilis lumaban kapag nakatagpo muli ng parehong mikrobyo."
+    },
+    {
+      "question": "Why complete all vaccine doses?",
+      "questionTagalog": "Bakit kailangang kumpletuhin ang mga bakuna?",
+      "answers": [
+        {
+          "text": "To get the recommended protection",
+          "textTagalog": "Para makuha ang sapat na proteksyon",
+          "isCorrect": true
+        },
+        {
+          "text": "To skip checkups",
+          "textTagalog": "Para hindi na magpa-checkup",
+          "isCorrect": false
+        },
+        {
+          "text": "To prevent every infection",
+          "textTagalog": "Para maiwasan ang lahat ng impeksyon",
+          "isCorrect": false
+        },
+        {
+          "text": "To make vaccines work instantly",
+          "textTagalog": "Para gumana agad ang mga bakuna",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Completing all recommended doses helps ensure the intended protection.",
+      "explanationTagalog": "Ang pagkumpleto ng mga bakuna ay nakakatulong upang makuha ang inaasahang proteksyon."
+    }
+  ]
+}

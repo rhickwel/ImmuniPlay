@@ -1,0 +1,654 @@
+{
+  "chapterID": 3,
+  "title": "Chapter 3",
+  "titleTagalog": "Kabanata 3",
+  "subtitle": "Learn about vaccine myths and facts.",
+  "subtitleTagalog": "Alamin ang mga maling paniniwala at katotohanan tungkol sa mga bakuna.",
+  "introCharacterPrefab": "Chapter2_Character_Intro",
+  "questions": [
+    {
+      "question": "Should you believe vaccine posts online right away?",
+      "questionTagalog": "Dapat bang agad maniwala sa mga post tungkol sa bakuna?",
+      "answers": [
+        {
+          "text": "No. Check reliable sources first.",
+          "textTagalog": "Hindi. Suriin muna ang mapagkakatiwalaang sources.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, people share them for a reason.",
+          "textTagalog": "Oo, may dahilan kung bakit ito ibinahagi.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, especially if it has many comments.",
+          "textTagalog": "Oo, lalo na kung maraming komento.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, everything online is true.",
+          "textTagalog": "Oo, lahat ng nasa internet ay totoo.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Not all online posts are accurate. Check reliable sources or ask a healthcare professional.",
+      "explanationTagalog": "Hindi lahat ng post online ay tama. Suriin ang mapagkakatiwalaang sources o magtanong sa health professional."
+    },
+    {
+      "question": "Do vaccines cause autism?",
+      "questionTagalog": "Nagdudulot ba ng autism ang mga bakuna?",
+      "answers": [
+        {
+          "text": "Yes, they affect brain development.",
+          "textTagalog": "Oo, naaapektuhan nito ang paglaki ng utak.",
+          "isCorrect": false
+        },
+        {
+          "text": "No. Research shows no link to autism.",
+          "textTagalog": "Hindi. Walang nakitang kaugnayan sa autism.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, but only when babies get many vaccines.",
+          "textTagalog": "Oo, kapag maraming bakuna ang natanggap ng sanggol.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, autism only affects adults.",
+          "textTagalog": "Hindi, mga adult lang ang nagkakaroon ng autism.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Scientific research has found no link between vaccines and autism.",
+      "explanationTagalog": "Walang nakitang kaugnayan ang mga bakuna at autism sa mga siyentipikong pag-aaral."
+    },
+    {
+      "question": "Do vaccines always cause serious illness?",
+      "questionTagalog": "Laging nagdudulot ba ng malubhang sakit ang mga bakuna?",
+      "answers": [
+        {
+          "text": "Yes, vaccines always cause serious illness.",
+          "textTagalog": "Oo, laging nagdudulot ng malubhang sakit ang bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "Mild effects are possible; serious reactions are rare.",
+          "textTagalog": "Maaaring magkaroon ng banayad na epekto; bihira ang malubhang reaksyon.",
+          "isCorrect": true
+        },
+        {
+          "text": "No vaccines have side effects.",
+          "textTagalog": "Walang side effect ang mga bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "All children have the same side effects.",
+          "textTagalog": "Pare-pareho ang side effect ng lahat ng bata.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Common side effects include mild fever and soreness. Serious reactions are rare.",
+      "explanationTagalog": "Karaniwang side effect ang banayad na lagnat at pananakit. Bihira ang malubhang reaksyon."
+    },
+    {
+      "question": "Is a mild fever after vaccination normal?",
+      "questionTagalog": "Normal ba ang banayad na lagnat pagkatapos magbakuna?",
+      "answers": [
+        {
+          "text": "Yes, it means the vaccine is dangerous.",
+          "textTagalog": "Oo, ibig sabihin ay mapanganib ang bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, it means the baby has the disease.",
+          "textTagalog": "Oo, ibig sabihin ay may sakit ang sanggol.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, it can be a temporary side effect.",
+          "textTagalog": "Hindi, maaari itong pansamantalang side effect.",
+          "isCorrect": true
+        },
+        {
+          "text": "No, babies cannot get a fever after vaccines.",
+          "textTagalog": "Hindi, hindi nilalagnat ang mga sanggol pagkatapos magbakuna.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A mild fever can happen as the immune system responds. Consult a healthcare professional if concerned.",
+      "explanationTagalog": "Maaaring magkaroon ng banayad na lagnat habang tumutugon ang immune system. Kumonsulta sa health professional kung nag-aalala."
+    },
+    {
+      "question": "Do vaccines contain tracking microchips?",
+      "questionTagalog": "May tracking microchip ba ang mga bakuna?",
+      "answers": [
+        {
+          "text": "Yes, every vaccine has one.",
+          "textTagalog": "Oo, may microchip ang bawat bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, but only childhood vaccines.",
+          "textTagalog": "Oo, pero sa mga bakuna lang para sa bata.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines do not contain tracking microchips.",
+          "textTagalog": "Hindi, walang tracking microchip ang mga bakuna.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, but they disappear after a few days.",
+          "textTagalog": "Oo, pero nawawala ito pagkatapos ng ilang araw.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines do not contain tracking microchips.",
+      "explanationTagalog": "Walang tracking microchip ang mga bakuna."
+    },
+    {
+      "question": "Do healthy babies still need vaccines?",
+      "questionTagalog": "Kailangan pa rin ba ng bakuna ang malusog na sanggol?",
+      "answers": [
+        {
+          "text": "Fact, healthy babies cannot get infections.",
+          "textTagalog": "Totoo, hindi nagkaka-impeksyon ang malusog na sanggol.",
+          "isCorrect": false
+        },
+        {
+          "text": "Myth, healthy babies still need protection.",
+          "textTagalog": "Maling paniniwala, kailangan pa rin nila ng proteksyon.",
+          "isCorrect": true
+        },
+        {
+          "text": "Fact, only sick babies need vaccines.",
+          "textTagalog": "Totoo, mga sanggol na may sakit lang ang kailangan ng bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "Fact, natural health is enough.",
+          "textTagalog": "Totoo, sapat na ang natural na kalusugan.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Even healthy babies can get serious diseases. Vaccines help protect them before they get sick.",
+      "explanationTagalog": "Kahit malusog ang sanggol, maaari pa rin siyang magkasakit. Tinutulungan ng bakuna na protektahan siya."
+    },
+    {
+      "question": "Is getting a disease better than getting vaccinated?",
+      "questionTagalog": "Mas mabuti bang magkasakit kaysa magpabakuna?",
+      "answers": [
+        {
+          "text": "Yes, natural infections are harmless.",
+          "textTagalog": "Oo, walang masamang epekto ang natural na impeksyon.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, vaccines cannot build immunity.",
+          "textTagalog": "Oo, hindi nagbibigay ng immunity ang bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines build protection without the full disease risks.",
+          "textTagalog": "Hindi, nagbibigay ng proteksyon ang bakuna nang hindi kailangang maranasan ang buong panganib ng sakit.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, every child needs to get sick.",
+          "textTagalog": "Oo, kailangang magkasakit ang bawat bata.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Natural infections can cause serious complications. Vaccines build protection without requiring the person to experience the disease.",
+      "explanationTagalog": "Maaaring magdulot ng malubhang komplikasyon ang natural na impeksyon. Nagbibigay ng proteksyon ang bakuna nang hindi kailangang maranasan ang sakit."
+    },
+    {
+      "question": "Can vaccines overwhelm a baby's immune system?",
+      "questionTagalog": "Nabab overload ba ng mga bakuna ang immune system ng sanggol?",
+      "answers": [
+        {
+          "text": "Yes, babies cannot handle vaccines.",
+          "textTagalog": "Oo, hindi kayang harapin ng sanggol ang mga bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, the schedule is designed for safe protection.",
+          "textTagalog": "Hindi, ginawa ang schedule para sa ligtas na proteksyon.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, vaccines must always be separated by months.",
+          "textTagalog": "Oo, dapat ilang buwan ang pagitan ng bawat bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines do not affect the immune system.",
+          "textTagalog": "Hindi, walang epekto ang bakuna sa immune system.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The recommended vaccine schedule is designed around children's health needs. Timely vaccination helps protect them.",
+      "explanationTagalog": "Ginawa ang vaccine schedule ayon sa pangangailangan ng mga bata. Ang tamang oras ng pagbabakuna ay tumutulong sa pagprotekta sa kanila."
+    },
+    {
+      "question": "Do vaccine ingredients stay in the body forever?",
+      "questionTagalog": "Nananatili ba sa katawan habambuhay ang mga sangkap ng bakuna?",
+      "answers": [
+        {
+          "text": "Yes, all ingredients stay forever.",
+          "textTagalog": "Oo, nananatili ang lahat ng sangkap habambuhay.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, the body processes them over time.",
+          "textTagalog": "Hindi, pinoproseso ito ng katawan sa paglipas ng panahon.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, they stay in the bloodstream permanently.",
+          "textTagalog": "Oo, nananatili ito sa dugo habambuhay.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, they cause infections for years.",
+          "textTagalog": "Oo, nagdudulot ito ng impeksyon sa loob ng maraming taon.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The body processes and clears vaccine components over time. Vaccines help the immune system develop protection.",
+      "explanationTagalog": "Pinoproseso at inaalis ng katawan ang mga sangkap ng bakuna sa paglipas ng panahon. Tinutulungan ng bakuna ang immune system na magkaroon ng proteksyon."
+    },
+    {
+      "question": "If a vaccinated child gets sick, do vaccines fail?",
+      "questionTagalog": "Kapag nagkasakit ang nabakunahang bata, ibig bang sabihin ay hindi gumana ang bakuna?",
+      "answers": [
+        {
+          "text": "Yes, vaccines prevent every illness.",
+          "textTagalog": "Oo, pinipigilan ng bakuna ang lahat ng sakit.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines protect against specific diseases but not completely.",
+          "textTagalog": "Hindi, may proteksyon ang bakuna laban sa ilang sakit pero hindi ito perpekto.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, vaccinated children should never get fevers.",
+          "textTagalog": "Oo, hindi dapat nilalagnat ang mga nabakunahang bata.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines only work for adults.",
+          "textTagalog": "Hindi, para lang sa mga adult ang bakuna.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines reduce the risk of specific diseases, but protection is not perfect. Some vaccinated people may still get infected.",
+      "explanationTagalog": "Binabawasan ng bakuna ang panganib ng ilang sakit, pero hindi perpekto ang proteksyon. Maaari pa ring magkaroon ng impeksyon ang ilang nabakunahan."
+    },
+    {
+      "question": "Are all vaccine ingredients poisonous?",
+      "questionTagalog": "Lason ba ang lahat ng sangkap ng bakuna?",
+      "answers": [
+        {
+          "text": "Yes, all vaccine ingredients are poisonous.",
+          "textTagalog": "Oo, lahat ng sangkap ng bakuna ay lason.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, they serve specific purposes and are tested for safety.",
+          "textTagalog": "Hindi, may kanya-kanyang gamit ang mga sangkap at sinusuri ang kaligtasan nito.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, vaccines contain only chemicals.",
+          "textTagalog": "Oo, puro kemikal ang mga bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines contain no ingredients.",
+          "textTagalog": "Hindi, walang sangkap ang mga bakuna.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccine ingredients serve specific purposes and are evaluated for safety before approval.",
+      "explanationTagalog": "May gamit ang bawat sangkap ng bakuna at sinusuri ang kaligtasan nito bago aprubahan."
+    },
+    {
+      "question": "Are vaccines used to cure existing illnesses?",
+      "questionTagalog": "Ginagamit ba ang bakuna para gamutin ang kasalukuyang sakit?",
+      "answers": [
+        {
+          "text": "Yes, vaccines cure existing infections.",
+          "textTagalog": "Oo, ginagamot ng bakuna ang mga impeksyon.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines mainly prevent specific diseases.",
+          "textTagalog": "Hindi, pangunahing ginagamit ang bakuna para maiwasan ang ilang sakit.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, they remove bacteria immediately.",
+          "textTagalog": "Oo, agad nitong inaalis ang bacteria.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, they replace all medicines.",
+          "textTagalog": "Oo, pinapalitan nito ang lahat ng gamot.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines prepare the immune system to fight specific infections. They are mainly used for prevention, not treatment.",
+      "explanationTagalog": "Inihahanda ng bakuna ang immune system laban sa ilang impeksyon. Pangunahing ginagamit ito para maiwasan ang sakit, hindi para gamutin ito."
+    },
+    {
+      "question": "Can vaccination help protect the community?",
+      "questionTagalog": "Nakakatulong ba ang pagbabakuna sa pagprotekta sa komunidad?",
+      "answers": [
+        {
+          "text": "No, only the vaccinated child benefits.",
+          "textTagalog": "Hindi, ang nabakunahang bata lang ang nakikinabang.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, it can reduce the spread of diseases.",
+          "textTagalog": "Oo, maaari nitong mabawasan ang pagkalat ng sakit.",
+          "isCorrect": true
+        },
+        {
+          "text": "No, vaccines make diseases spread faster.",
+          "textTagalog": "Hindi, mas pinapabilis ng bakuna ang pagkalat ng sakit.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, vaccinated people cannot carry infections.",
+          "textTagalog": "Oo, hindi maaaring magdala ng impeksyon ang mga nabakunahan.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccination can reduce the spread of certain diseases and help protect vulnerable people in the community.",
+      "explanationTagalog": "Maaaring mabawasan ng pagbabakuna ang pagkalat ng ilang sakit at makatulong na protektahan ang mga taong madaling magkasakit."
+    },
+    {
+      "question": "Will all babies have the same vaccine reactions?",
+      "questionTagalog": "Pare-pareho ba ang reaksyon ng lahat ng sanggol sa bakuna?",
+      "answers": [
+        {
+          "text": "Yes, all babies react the same way.",
+          "textTagalog": "Oo, pare-pareho ang reaksyon ng lahat ng sanggol.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, reactions can differ between children.",
+          "textTagalog": "Hindi, maaaring magkaiba ang reaksyon ng bawat bata.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, every vaccine causes the same reaction.",
+          "textTagalog": "Oo, pare-pareho ang reaksyon sa bawat bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines never cause reactions.",
+          "textTagalog": "Hindi, walang reaksyon ang mga bakuna.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Children may respond differently to vaccines. One child's experience does not predict another child's reaction.",
+      "explanationTagalog": "Maaaring magkaiba ang reaksyon ng mga bata sa bakuna. Hindi ibig sabihin na pareho ang mararanasan ng ibang bata."
+    },
+    {
+      "question": "An influencer shares a vaccine claim without proof. What should you do?",
+      "questionTagalog": "May influencer na nagbahagi ng claim tungkol sa bakuna na walang ebidensya. Ano ang dapat mong gawin?",
+      "answers": [
+        {
+          "text": "Believe it because they are famous.",
+          "textTagalog": "Maniwala dahil sikat siya.",
+          "isCorrect": false
+        },
+        {
+          "text": "Share it immediately.",
+          "textTagalog": "I-share agad ito.",
+          "isCorrect": false
+        },
+        {
+          "text": "Check reliable health sources first.",
+          "textTagalog": "Suriin muna ang mapagkakatiwalaang health sources.",
+          "isCorrect": true
+        },
+        {
+          "text": "Believe it because they have many followers.",
+          "textTagalog": "Maniwala dahil marami siyang followers.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Popularity does not guarantee accuracy. Check vaccine claims using scientific evidence and reliable health sources.",
+      "explanationTagalog": "Hindi ibig sabihin na tama ang impormasyon dahil sikat ang nagbahagi nito. Suriin ang claim gamit ang siyentipikong ebidensya at mapagkakatiwalaang sources."
+    },
+    {
+      "question": "Should you skip vaccines if your baby looks healthy?",
+      "questionTagalog": "Dapat bang laktawan ang bakuna kung mukhang malusog ang sanggol?",
+      "answers": [
+        {
+          "text": "Yes, healthy babies do not need vaccines.",
+          "textTagalog": "Oo, hindi kailangan ng bakuna ang malusog na sanggol.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, follow the recommended vaccine schedule.",
+          "textTagalog": "Hindi, sundin ang recommended vaccine schedule.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, vaccines are only needed during outbreaks.",
+          "textTagalog": "Oo, kailangan lang ng bakuna kapag may outbreak.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, natural immunity is always enough.",
+          "textTagalog": "Oo, sapat na palagi ang natural immunity.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines are scheduled to protect children at the appropriate ages. Skipping doses can leave them vulnerable to preventable diseases.",
+      "explanationTagalog": "May tamang edad para sa bawat bakuna. Ang paglaktaw ng dose ay maaaring mag-iwan sa bata na walang sapat na proteksyon laban sa mga sakit."
+    },
+    {
+      "question": "Does illness after vaccination prove the vaccine caused it?",
+      "questionTagalog": "Kapag nagkasakit pagkatapos magbakuna, ibig bang sabihin ay bakuna ang sanhi?",
+      "answers": [
+        {
+          "text": "Yes, every illness after vaccination is caused by it.",
+          "textTagalog": "Oo, bakuna ang sanhi ng lahat ng sakit pagkatapos magbakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, timing alone does not prove the cause.",
+          "textTagalog": "Hindi, hindi sapat ang timing para malaman ang sanhi.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, vaccines always cause infections.",
+          "textTagalog": "Oo, laging nagdudulot ng impeksyon ang bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, babies cannot get sick after vaccination.",
+          "textTagalog": "Hindi, hindi nagkakasakit ang mga sanggol pagkatapos magbakuna.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An illness after vaccination does not automatically mean the vaccine caused it. A healthcare professional can assess the situation.",
+      "explanationTagalog": "Hindi ibig sabihin na bakuna ang sanhi ng sakit dahil nangyari ito pagkatapos magbakuna. Maaaring suriin ito ng health professional."
+    },
+    {
+      "question": "Can babies receive several recommended vaccines in one visit?",
+      "questionTagalog": "Maaari bang tumanggap ng ilang bakuna ang sanggol sa isang pagbisita?",
+      "answers": [
+        {
+          "text": "No, vaccines must be months apart.",
+          "textTagalog": "Hindi, dapat ilang buwan ang pagitan ng mga bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, when recommended for that visit.",
+          "textTagalog": "Oo, kung ito ay inirerekomenda sa pagbisitang iyon.",
+          "isCorrect": true
+        },
+        {
+          "text": "No, vaccines cancel each other out.",
+          "textTagalog": "Hindi, nawawala ang bisa ng mga bakuna kapag pinagsabay.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, but only when the baby is sick.",
+          "textTagalog": "Oo, pero kapag may sakit lang ang sanggol.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Recommended vaccines can be given during the same visit when appropriate. Following the schedule helps provide timely protection.",
+      "explanationTagalog": "Maaaring ibigay ang mga bakuna sa parehong pagbisita kung ito ay angkop. Ang pagsunod sa schedule ay nagbibigay ng proteksyon sa tamang oras."
+    },
+    {
+      "question": "If your baby has no side effects, did the vaccine fail?",
+      "questionTagalog": "Kung walang side effect ang sanggol, ibig bang hindi gumana ang bakuna?",
+      "answers": [
+        {
+          "text": "Yes, every effective vaccine causes fever.",
+          "textTagalog": "Oo, laging nagdudulot ng lagnat ang mabisang bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines can work without noticeable side effects.",
+          "textTagalog": "Hindi, maaaring gumana ang bakuna kahit walang kapansin-pansing side effect.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, side effects are needed for immunity.",
+          "textTagalog": "Oo, kailangan ng side effect para magkaroon ng immunity.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines only work if babies sleep afterward.",
+          "textTagalog": "Hindi, gumagana lang ang bakuna kapag natulog ang sanggol pagkatapos.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Not every child experiences side effects. Their absence does not mean the vaccine failed to work.",
+      "explanationTagalog": "Hindi lahat ng bata ay nakakaranas ng side effect. Hindi ibig sabihin na hindi gumana ang bakuna kapag walang side effect."
+    },
+    {
+      "question": "Which source is best for vaccine information?",
+      "questionTagalog": "Aling source ang pinakamahusay para sa impormasyon tungkol sa bakuna?",
+      "answers": [
+        {
+          "text": "Anonymous social media posts",
+          "textTagalog": "Mga anonymous na post sa social media",
+          "isCorrect": false
+        },
+        {
+          "text": "Forwarded group messages",
+          "textTagalog": "Mga forwarded message sa group chat",
+          "isCorrect": false
+        },
+        {
+          "text": "Health authorities and healthcare professionals",
+          "textTagalog": "Mga health authority at health professional",
+          "isCorrect": true
+        },
+        {
+          "text": "Comments with many likes",
+          "textTagalog": "Mga komentong maraming likes",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Health authorities and healthcare professionals provide evidence-based vaccine information.",
+      "explanationTagalog": "Nagbibigay ng impormasyong batay sa ebidensya ang mga health authority at health professional."
+    },
+    {
+      "question": "Are vaccines tested for safety before approval?",
+      "questionTagalog": "Sinusuri ba ang kaligtasan ng bakuna bago ito aprubahan?",
+      "answers": [
+        {
+          "text": "Myth, vaccines are not tested.",
+          "textTagalog": "Maling paniniwala, hindi sinusuri ang mga bakuna.",
+          "isCorrect": false
+        },
+        {
+          "text": "Fact, vaccines undergo safety testing.",
+          "textTagalog": "Totoo, sinusuri ang kaligtasan ng mga bakuna.",
+          "isCorrect": true
+        },
+        {
+          "text": "Myth, only medicines are tested.",
+          "textTagalog": "Maling paniniwala, gamot lang ang sinusuri.",
+          "isCorrect": false
+        },
+        {
+          "text": "Myth, vaccine safety is never monitored.",
+          "textTagalog": "Maling paniniwala, hindi sinusubaybayan ang kaligtasan ng bakuna.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines undergo testing before approval, and their safety continues to be monitored afterward.",
+      "explanationTagalog": "Sinusuri ang mga bakuna bago aprubahan at patuloy na mino-monitor ang kaligtasan nito pagkatapos."
+    },
+    {
+      "question": "Do vaccines provide 100% protection against every disease?",
+      "questionTagalog": "100% ba ang proteksyon ng bakuna laban sa lahat ng sakit?",
+      "answers": [
+        {
+          "text": "Yes, vaccinated children never get sick.",
+          "textTagalog": "Oo, hindi nagkakasakit ang mga nabakunahang bata.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines protect against specific diseases but not completely.",
+          "textTagalog": "Hindi, nagbibigay ito ng proteksyon laban sa ilang sakit pero hindi 100%.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, one vaccine prevents all infections.",
+          "textTagalog": "Oo, isang bakuna ang pumipigil sa lahat ng impeksyon.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, vaccines provide no protection.",
+          "textTagalog": "Hindi, walang proteksyon ang mga bakuna.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vaccines protect against specific diseases, but protection is not always complete. Completing recommended doses helps provide the best protection.",
+      "explanationTagalog": "Pinoprotektahan ng bakuna laban sa ilang sakit, pero hindi laging kumpleto ang proteksyon. Ang pagkumpleto ng mga dose ay nagbibigay ng mas mahusay na proteksyon."
+    },
+    {
+      "question": "Should you believe vaccine claims from trusted family members without checking?",
+      "questionTagalog": "Dapat bang maniwala agad sa vaccine claims ng pinagkakatiwalaang kapamilya?",
+      "answers": [
+        {
+          "text": "Yes, family always gives correct health information.",
+          "textTagalog": "Oo, laging tama ang health information ng pamilya.",
+          "isCorrect": false
+        },
+        {
+          "text": "No, verify claims using reliable health sources.",
+          "textTagalog": "Hindi, suriin ang impormasyon gamit ang mapagkakatiwalaang health sources.",
+          "isCorrect": true
+        },
+        {
+          "text": "Yes, family experiences are better than research.",
+          "textTagalog": "Oo, mas mahalaga ang karanasan ng pamilya kaysa research.",
+          "isCorrect": false
+        },
+        {
+          "text": "Yes, vaccine information needs no checking.",
+          "textTagalog": "Oo, hindi na kailangang suriin ang impormasyon tungkol sa bakuna.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Even trusted people can share incorrect information. Verify vaccine claims before making decisions for your baby.",
+      "explanationTagalog": "Maaari ring magbahagi ng maling impormasyon ang mga pinagkakatiwalaang tao. Suriin muna ang vaccine claims bago magdesisyon para sa iyong sanggol."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Side menu_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 9b3d88ea698ca464899e447393589cc4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 6110838784
+    m_Localized: Home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185387974656
+    m_Localized: Quiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2055225475072
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4856534007808
+    m_Localized: QUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6065747656704
+    m_Localized: SKIP VIDEO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6597879005184
+    m_Localized: NEXT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6800468082688
+    m_Localized: PROCEED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8324111925248
+    m_Localized: Skip Dialogue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12453966249984
+    m_Localized: GROCERY LIST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12710007537664
+    m_Localized: Chicken Breasts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12777854599168
+    m_Localized: Broccoli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12919001317376
+    m_Localized: Milk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12960390709248
+    m_Localized: Carrot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13008306438144
+    m_Localized: Squash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13341262872576
+    m_Localized: Rice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16398763687936
+    m_Localized: WALK TO THE HEALTH CENTER ENTANCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16687990308864
+    m_Localized: CONTINUE WALKING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18087629553664
+    m_Localized: HEAD TO THE OB CLINIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18419805847552
+    m_Localized: Pediatric Clinic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19306007756800
+    m_Localized: OB Clinic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24067448766464
+    m_Localized: CHAPTER 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24265948397568
+    m_Localized: PRENATAL CHECKUP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24929910915072
+    m_Localized: (Prenatal Care)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25309617061888
+    m_Localized: TAKE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25460670726144
+    m_Localized: PUT BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65390977482752
+    m_Localized: WALK TO EXIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65959100153856
+    m_Localized: WHAT IS EPI?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66048707264512
+    m_Localized: WHAT IS VACCINATION?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66453541486592
+    m_Localized: CONTINUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70161054564352
+    m_Localized: CHAPTER 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70227874021376
+    m_Localized: BIRTH VACCINES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 472352198230016
+    m_Localized: THIRD TRIMESTER
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

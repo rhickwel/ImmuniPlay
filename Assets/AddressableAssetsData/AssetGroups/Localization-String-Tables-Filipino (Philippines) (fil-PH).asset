@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Filipino (Philippines) (fil-PH)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-Filipino (Philippines) (fil-PH)
+  m_GUID: c4d87b3891058594ba4240b36bd8bb53
+  m_SerializeEntries:
+  - m_GUID: 562f12a78711cf649b34ea47bc6e3002
+    m_Address: UI_text_fil-PH
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f1cbb4440ce17146b8784fd297a48d8
+    m_Address: Side menu_fil-PH
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f40fb17dc2533114da755dcaddbc8641
+    m_Address: ConfirmationPanel_fil-PH
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5c28bc206109734987b3cc73f4286e5
+    m_Address: TOC_fil-PH
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 66f24889c70937f4b9f62cb7b6bbb876, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 9aa2768a93645e44db784ed02402edbd, type: 2}
+    - {fileID: 11400000, guid: 76d42a2d743d204409047cfc2ea2345a, type: 2}
+    - {fileID: 11400000, guid: 910e3aa7959b8564caed5840e32d7483, type: 2}

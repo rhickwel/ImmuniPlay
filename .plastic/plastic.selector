@@ -1,0 +1,3 @@
+repository "ImmuniPlay/MyAndroidApp@18968379713449@cloud"
+  path "/"
+    smartbranch "/main/Valdez/Final"

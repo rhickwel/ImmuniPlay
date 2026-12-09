@@ -1,0 +1,598 @@
+{
+  "chapterID": 4,
+  "title": "Chapter 4",
+  "titleTagalog": "Kabanata 4",
+  "subtitle": "Learn about vaccines given at weeks 6, 10, and 14.",
+  "subtitleTagalog": "Alamin ang mga bakunang ibinibigay sa ika-6, ika-10, at ika-14 na linggo.",
+  "introCharacterPrefab": "Chapter4_Character_Intro",
+  "questions": [
+    {
+      "question": "When is the first Pentavalent dose?",
+      "questionTagalog": "Kailan ang unang dose ng Pentavalent?",
+      "answers": [
+        {
+          "text": "6 weeks",
+          "textTagalog": "6 na linggo",
+          "isCorrect": true
+        },
+        {
+          "text": "10 weeks",
+          "textTagalog": "10 linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "14 weeks",
+          "textTagalog": "14 na linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "9 months",
+          "textTagalog": "9 na buwan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The first Pentavalent dose is given at 6 weeks.",
+      "explanationTagalog": "Ang unang dose ng Pentavalent ay ibinibigay sa ika-6 na linggo."
+    },
+    {
+      "question": "What five diseases does Pentavalent prevent?",
+      "questionTagalog": "Anong limang sakit ang pinipigilan ng Pentavalent?",
+      "answers": [
+        {
+          "text": "Diphtheria, Pertussis, Tetanus, Hepatitis B, and Hib",
+          "textTagalog": "Diphtheria, Pertussis, Tetanus, Hepatitis B, at Hib",
+          "isCorrect": true
+        },
+        {
+          "text": "Measles, Mumps, Rubella, Polio, and TB",
+          "textTagalog": "Tigdas, Mumps, Rubella, Polio, at TB",
+          "isCorrect": false
+        },
+        {
+          "text": "Pneumonia, Measles, Tetanus, Polio, and Rubella",
+          "textTagalog": "Pneumonia, Tigdas, Tetanus, Polio, at Rubella",
+          "isCorrect": false
+        },
+        {
+          "text": "Hepatitis A, Chickenpox, Flu, Polio, and Hib",
+          "textTagalog": "Hepatitis A, Bulutong, Flu, Polio, at Hib",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Pentavalent protects against five diseases: Diphtheria, Pertussis, Tetanus, Hepatitis B, and Hib.",
+      "explanationTagalog": "Pinoprotektahan ng Pentavalent laban sa Diphtheria, Pertussis, Tetanus, Hepatitis B, at Hib."
+    },
+    {
+      "question": "When is the second Pentavalent dose?",
+      "questionTagalog": "Kailan ang ikalawang dose ng Pentavalent?",
+      "answers": [
+        {
+          "text": "6 weeks",
+          "textTagalog": "6 na linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "10 weeks",
+          "textTagalog": "10 linggo",
+          "isCorrect": true
+        },
+        {
+          "text": "14 weeks",
+          "textTagalog": "14 na linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "9 months",
+          "textTagalog": "9 na buwan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The second Pentavalent dose is given at 10 weeks.",
+      "explanationTagalog": "Ang ikalawang dose ng Pentavalent ay ibinibigay sa ika-10 linggo."
+    },
+    {
+      "question": "What is Pentavalent's main purpose?",
+      "questionTagalog": "Ano ang pangunahing layunin ng Pentavalent?",
+      "answers": [
+        {
+          "text": "Protect against five serious diseases",
+          "textTagalog": "Protektahan laban sa limang malubhang sakit",
+          "isCorrect": true
+        },
+        {
+          "text": "Prevent common coughs only",
+          "textTagalog": "Pigilan ang karaniwang ubo lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "Prevent all allergies",
+          "textTagalog": "Pigilan ang lahat ng allergy",
+          "isCorrect": false
+        },
+        {
+          "text": "Treat infections",
+          "textTagalog": "Gamutin ang mga impeksyon",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Pentavalent combines protection against five serious diseases in one vaccine.",
+      "explanationTagalog": "Pinagsasama ng Pentavalent ang proteksyon laban sa limang malubhang sakit sa isang bakuna."
+    },
+    {
+      "question": "Which disease causes whooping cough?",
+      "questionTagalog": "Anong sakit ang nagdudulot ng matinding ubo?",
+      "answers": [
+        {
+          "text": "Pertussis",
+          "textTagalog": "Pertussis",
+          "isCorrect": true
+        },
+        {
+          "text": "Diphtheria",
+          "textTagalog": "Diphtheria",
+          "isCorrect": false
+        },
+        {
+          "text": "Hepatitis B",
+          "textTagalog": "Hepatitis B",
+          "isCorrect": false
+        },
+        {
+          "text": "Tetanus",
+          "textTagalog": "Tetanus",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Pertussis, or whooping cough, causes severe coughing spells.",
+      "explanationTagalog": "Ang Pertussis o whooping cough ay nagdudulot ng matinding pag-ubo."
+    },
+    {
+      "question": "Which disease causes lockjaw and muscle stiffness?",
+      "questionTagalog": "Anong sakit ang nagdudulot ng paninigas ng panga at kalamnan?",
+      "answers": [
+        {
+          "text": "Tetanus",
+          "textTagalog": "Tetanus",
+          "isCorrect": true
+        },
+        {
+          "text": "Hepatitis B",
+          "textTagalog": "Hepatitis B",
+          "isCorrect": false
+        },
+        {
+          "text": "Pertussis",
+          "textTagalog": "Pertussis",
+          "isCorrect": false
+        },
+        {
+          "text": "Pneumococcal disease",
+          "textTagalog": "Pneumococcal disease",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Tetanus affects the nervous system and can cause painful muscle stiffness, including lockjaw.",
+      "explanationTagalog": "Apektado ng Tetanus ang nervous system at nagdudulot ng masakit na paninigas ng kalamnan at panga."
+    },
+    {
+      "question": "When is the third Pentavalent dose?",
+      "questionTagalog": "Kailan ang ikatlong dose ng Pentavalent?",
+      "answers": [
+        {
+          "text": "6 weeks",
+          "textTagalog": "6 na linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "10 weeks",
+          "textTagalog": "10 linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "14 weeks",
+          "textTagalog": "14 na linggo",
+          "isCorrect": true
+        },
+        {
+          "text": "12 months",
+          "textTagalog": "12 buwan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The third Pentavalent dose is given at 14 weeks.",
+      "explanationTagalog": "Ang ikatlong dose ng Pentavalent ay ibinibigay sa ika-14 na linggo."
+    },
+    {
+      "question": "What does OPV stand for?",
+      "questionTagalog": "Ano ang ibig sabihin ng OPV?",
+      "answers": [
+        {
+          "text": "Oral Polio Vaccine",
+          "textTagalog": "Oral Polio Vaccine",
+          "isCorrect": true
+        },
+        {
+          "text": "Organ Protection Vaccine",
+          "textTagalog": "Organ Protection Vaccine",
+          "isCorrect": false
+        },
+        {
+          "text": "Oral Pneumonia Vaccine",
+          "textTagalog": "Oral Pneumonia Vaccine",
+          "isCorrect": false
+        },
+        {
+          "text": "Organized Prevention Vaccine",
+          "textTagalog": "Organized Prevention Vaccine",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "OPV means Oral Polio Vaccine, given by mouth to protect against polio.",
+      "explanationTagalog": "Ang OPV ay Oral Polio Vaccine na iniinom upang makatulong na maiwasan ang Polio."
+    },
+    {
+      "question": "How is OPV given?",
+      "questionTagalog": "Paano ibinibigay ang OPV?",
+      "answers": [
+        {
+          "text": "Oral drops",
+          "textTagalog": "Patak sa bibig",
+          "isCorrect": true
+        },
+        {
+          "text": "Arm injection",
+          "textTagalog": "Iniksyon sa braso",
+          "isCorrect": false
+        },
+        {
+          "text": "Thigh injection",
+          "textTagalog": "Iniksyon sa hita",
+          "isCorrect": false
+        },
+        {
+          "text": "Nasal spray",
+          "textTagalog": "Spray sa ilong",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "OPV is given as drops by mouth.",
+      "explanationTagalog": "Ang OPV ay ibinibigay bilang patak sa bibig."
+    },
+    {
+      "question": "What disease does OPV prevent?",
+      "questionTagalog": "Anong sakit ang pinipigilan ng OPV?",
+      "answers": [
+        {
+          "text": "Polio",
+          "textTagalog": "Polio",
+          "isCorrect": true
+        },
+        {
+          "text": "Diphtheria",
+          "textTagalog": "Diphtheria",
+          "isCorrect": false
+        },
+        {
+          "text": "Pneumonia",
+          "textTagalog": "Pneumonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Measles",
+          "textTagalog": "Tigdas",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "OPV protects against poliovirus, which can cause permanent paralysis.",
+      "explanationTagalog": "Pinoprotektahan ng OPV laban sa Polio na maaaring magdulot ng permanenteng paralisis."
+    },
+    {
+      "question": "When is the second OPV dose?",
+      "questionTagalog": "Kailan ang ikalawang dose ng OPV?",
+      "answers": [
+        {
+          "text": "6 weeks",
+          "textTagalog": "6 na linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "10 weeks",
+          "textTagalog": "10 linggo",
+          "isCorrect": true
+        },
+        {
+          "text": "14 weeks",
+          "textTagalog": "14 na linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "9 months",
+          "textTagalog": "9 na buwan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The second OPV dose is scheduled at 10 weeks.",
+      "explanationTagalog": "Ang ikalawang dose ng OPV ay nakatakda sa ika-10 linggo."
+    },
+    {
+      "question": "What can Polio cause?",
+      "questionTagalog": "Ano ang maaaring idulot ng Polio?",
+      "answers": [
+        {
+          "text": "Muscle weakness and permanent paralysis",
+          "textTagalog": "Panghihina ng kalamnan at permanenteng paralisis",
+          "isCorrect": true
+        },
+        {
+          "text": "Skin irritation only",
+          "textTagalog": "Pangangati ng balat lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "Stomach pain only",
+          "textTagalog": "Pananakit ng tiyan lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "Tooth discoloration",
+          "textTagalog": "Pagbabago ng kulay ng ngipin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Polio can damage the nervous system and cause permanent paralysis.",
+      "explanationTagalog": "Maaaring makasira ng nervous system ang Polio at magdulot ng permanenteng paralisis."
+    },
+    {
+      "question": "What does PCV stand for?",
+      "questionTagalog": "Ano ang ibig sabihin ng PCV?",
+      "answers": [
+        {
+          "text": "Pneumococcal Conjugate Vaccine",
+          "textTagalog": "Pneumococcal Conjugate Vaccine",
+          "isCorrect": true
+        },
+        {
+          "text": "Polio Combination Vaccine",
+          "textTagalog": "Polio Combination Vaccine",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediatric Care Vaccine",
+          "textTagalog": "Pediatric Care Vaccine",
+          "isCorrect": false
+        },
+        {
+          "text": "Preventive Childhood Vaccine",
+          "textTagalog": "Preventive Childhood Vaccine",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "PCV means Pneumococcal Conjugate Vaccine, which protects against certain pneumococcal bacteria.",
+      "explanationTagalog": "Ang PCV ay Pneumococcal Conjugate Vaccine na proteksyon laban sa ilang pneumococcal bacteria."
+    },
+    {
+      "question": "What can PCV prevent?",
+      "questionTagalog": "Anong mga sakit ang maaaring maiwasan ng PCV?",
+      "answers": [
+        {
+          "text": "Pneumonia and meningitis",
+          "textTagalog": "Pneumonia at meningitis",
+          "isCorrect": true
+        },
+        {
+          "text": "Measles and mumps",
+          "textTagalog": "Tigdas at mumps",
+          "isCorrect": false
+        },
+        {
+          "text": "Diphtheria and tetanus",
+          "textTagalog": "Diphtheria at tetanus",
+          "isCorrect": false
+        },
+        {
+          "text": "Chickenpox and rubella",
+          "textTagalog": "Bulutong at rubella",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "PCV protects against pneumococcal infections, including pneumonia and meningitis.",
+      "explanationTagalog": "Pinoprotektahan ng PCV laban sa pneumococcal infections, kabilang ang pneumonia at meningitis."
+    },
+    {
+      "question": "When is the first PCV dose?",
+      "questionTagalog": "Kailan ang unang dose ng PCV?",
+      "answers": [
+        {
+          "text": "6 weeks",
+          "textTagalog": "6 na linggo",
+          "isCorrect": true
+        },
+        {
+          "text": "10 weeks",
+          "textTagalog": "10 linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "14 weeks",
+          "textTagalog": "14 na linggo",
+          "isCorrect": false
+        },
+        {
+          "text": "9 months",
+          "textTagalog": "9 na buwan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The first PCV dose is given at 6 weeks.",
+      "explanationTagalog": "Ang unang dose ng PCV ay ibinibigay sa ika-6 na linggo."
+    },
+    {
+      "question": "What is the difference between OPV and IPV?",
+      "questionTagalog": "Ano ang pagkakaiba ng OPV at IPV?",
+      "answers": [
+        {
+          "text": "OPV is oral; IPV is injected",
+          "textTagalog": "OPV ay iniinom; IPV ay ini-inject",
+          "isCorrect": true
+        },
+        {
+          "text": "OPV is injected; IPV is oral",
+          "textTagalog": "OPV ay ini-inject; IPV ay iniinom",
+          "isCorrect": false
+        },
+        {
+          "text": "Both are oral drops",
+          "textTagalog": "Pareho silang patak sa bibig",
+          "isCorrect": false
+        },
+        {
+          "text": "Both prevent pneumonia",
+          "textTagalog": "Pareho silang pumipigil sa pneumonia",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "OPV is given by mouth, while IPV is given by injection. Both protect against Polio.",
+      "explanationTagalog": "Ang OPV ay iniinom, habang ang IPV ay ini-inject. Pareho silang proteksyon laban sa Polio."
+    },
+    {
+      "question": "When is IPV given in the routine infant schedule?",
+      "questionTagalog": "Kailan ibinibigay ang IPV sa regular na schedule ng sanggol?",
+      "answers": [
+        {
+          "text": "6 weeks only",
+          "textTagalog": "6 na linggo lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "10 weeks only",
+          "textTagalog": "10 linggo lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "14 weeks and 9 months",
+          "textTagalog": "14 na linggo at 9 na buwan",
+          "isCorrect": true
+        },
+        {
+          "text": "Birth and 6 weeks",
+          "textTagalog": "Kapanganakan at 6 na linggo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The routine schedule includes IPV at 14 weeks and 9 months.",
+      "explanationTagalog": "Kasama sa regular na schedule ang IPV sa ika-14 na linggo at 9 na buwan."
+    },
+    {
+      "question": "Which vaccines are given at 10 weeks?",
+      "questionTagalog": "Anong mga bakuna ang ibinibigay sa ika-10 linggo?",
+      "answers": [
+        {
+          "text": "Second doses of Pentavalent, OPV, and PCV",
+          "textTagalog": "Ikalawang dose ng Pentavalent, OPV, at PCV",
+          "isCorrect": true
+        },
+        {
+          "text": "Third doses of Pentavalent, OPV, and PCV",
+          "textTagalog": "Ikatlong dose ng Pentavalent, OPV, at PCV",
+          "isCorrect": false
+        },
+        {
+          "text": "First doses of Pentavalent, OPV, and PCV",
+          "textTagalog": "Unang dose ng Pentavalent, OPV, at PCV",
+          "isCorrect": false
+        },
+        {
+          "text": "IPV only",
+          "textTagalog": "IPV lamang",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "At 10 weeks, babies receive their second doses of Pentavalent, OPV, and PCV.",
+      "explanationTagalog": "Sa ika-10 linggo, ibinibigay ang ikalawang dose ng Pentavalent, OPV, at PCV."
+    },
+    {
+      "question": "Which vaccines are given at 14 weeks?",
+      "questionTagalog": "Anong mga bakuna ang ibinibigay sa ika-14 na linggo?",
+      "answers": [
+        {
+          "text": "Third doses of Pentavalent, OPV, and PCV, plus IPV",
+          "textTagalog": "Ikatlong dose ng Pentavalent, OPV, at PCV, kasama ang IPV",
+          "isCorrect": true
+        },
+        {
+          "text": "First doses of Pentavalent, OPV, and PCV",
+          "textTagalog": "Unang dose ng Pentavalent, OPV, at PCV",
+          "isCorrect": false
+        },
+        {
+          "text": "Second doses of Pentavalent, OPV, and PCV only",
+          "textTagalog": "Ikalawang dose ng Pentavalent, OPV, at PCV lamang",
+          "isCorrect": false
+        },
+        {
+          "text": "MMR and BCG",
+          "textTagalog": "MMR at BCG",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "At 14 weeks, babies receive the third doses of Pentavalent, OPV, and PCV, plus IPV.",
+      "explanationTagalog": "Sa ika-14 na linggo, ibinibigay ang ikatlong dose ng Pentavalent, OPV, at PCV, kasama ang IPV."
+    },
+    {
+      "question": "Why complete the 6-, 10-, and 14-week vaccines?",
+      "questionTagalog": "Bakit kailangang kumpletuhin ang mga bakuna sa ika-6, ika-10, at ika-14 na linggo?",
+      "answers": [
+        {
+          "text": "To build protection against serious diseases",
+          "textTagalog": "Para magkaroon ng proteksyon laban sa malubhang sakit",
+          "isCorrect": true
+        },
+        {
+          "text": "To prevent every illness",
+          "textTagalog": "Para maiwasan ang lahat ng sakit",
+          "isCorrect": false
+        },
+        {
+          "text": "To skip future checkups",
+          "textTagalog": "Para hindi na magpa-checkup",
+          "isCorrect": false
+        },
+        {
+          "text": "To replace proper nutrition",
+          "textTagalog": "Para palitan ang wastong nutrisyon",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Completing the vaccine series helps protect babies against serious preventable diseases.",
+      "explanationTagalog": "Ang pagkumpleto ng mga bakuna ay tumutulong na protektahan ang mga sanggol laban sa malubhang sakit na maiiwasan."
+    },
+    {
+      "question": "What should you do if you miss the 10-week vaccines?",
+      "questionTagalog": "Ano ang dapat gawin kapag hindi natanggap ang mga bakuna sa ika-10 linggo?",
+      "answers": [
+        {
+          "text": "Visit a health center for catch-up vaccines",
+          "textTagalog": "Pumunta sa health center para sa mga catch-up vaccine",
+          "isCorrect": true
+        },
+        {
+          "text": "Wait until the baby is one year old",
+          "textTagalog": "Maghintay hanggang isang taong gulang ang sanggol",
+          "isCorrect": false
+        },
+        {
+          "text": "Restart all vaccines on your own",
+          "textTagalog": "Ulitin ang lahat ng bakuna nang walang payo",
+          "isCorrect": false
+        },
+        {
+          "text": "Skip the missed doses",
+          "textTagalog": "Laktawan na ang mga hindi natanggap na dose",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Ask a healthcare professional about the catch-up schedule for missed doses. Do not abandon the vaccine series.",
+      "explanationTagalog": "Magtanong sa health professional tungkol sa catch-up schedule ng mga hindi natanggap na dose. Huwag ihinto ang pagbabakuna."
+    }
+  ]
+}

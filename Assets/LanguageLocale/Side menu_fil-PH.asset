@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Side menu_fil-PH
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fil-PH
+  m_SharedData: {fileID: 11400000, guid: 9b3d88ea698ca464899e447393589cc4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 6110838784
+    m_Localized: Tahanan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185387974656
+    m_Localized: Pagsusulit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2055225475072
+    m_Localized: Mga Setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4856534007808
+    m_Localized: UMALIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6065747656704
+    m_Localized: I-SKIP ANG VIDEO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6597879005184
+    m_Localized: SUSUNOD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6800468082688
+    m_Localized: MAGPATULOY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8324111925248
+    m_Localized: I-Skip ang Usapan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12453966249984
+    m_Localized: LISTAHAN NG BIBILIHIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12710007537664
+    m_Localized: Dibdib ng Manok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12777854599168
+    m_Localized: Brokoli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12919001317376
+    m_Localized: Gatas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12960390709248
+    m_Localized: Karot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13008306438144
+    m_Localized: Kalabasa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13341262872576
+    m_Localized: Bigas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16398763687936
+    m_Localized: MAGLAKAD SA ENTRADA NG HEALTH CENTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16687990308864
+    m_Localized: IPAGPATULOY ANG PAGLALAKAD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18087629553664
+    m_Localized: PUMUNTA SA OB KLINIKA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18419805847552
+    m_Localized: Pediatric Klinika
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19306007756800
+    m_Localized: OB Klinika
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24067448766464
+    m_Localized: KABANATA 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24265948397568
+    m_Localized: PAGSUSURI SA BUNTIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24929910915072
+    m_Localized: (Pagsusuri sa Buntis)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25309617061888
+    m_Localized: KUNIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25460670726144
+    m_Localized: IBALIK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65390977482752
+    m_Localized: MAGLAKAD PAPALAYO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65959100153856
+    m_Localized: ANO ANG EPI?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66048707264512
+    m_Localized: ANO ANG BAKUNASYON?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66453541486592
+    m_Localized: IPAGPATULOY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70161054564352
+    m_Localized: KABANATA 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70227874021376
+    m_Localized: BAKUNA SA KAPANGANAKAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 472352198230016
+    m_Localized: IKATLONG TRIMESTER
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

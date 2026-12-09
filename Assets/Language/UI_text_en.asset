@@ -1,0 +1,353 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_text_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 5aa18dcaab423154cb316ee8fef7909a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 48681035776000
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52364444188672
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52428101140480
+    m_Localized: Dialouge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53043200016384
+    m_Localized: 'Language:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53822770135040
+    m_Localized: START
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53887941230592
+    m_Localized: QUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10720480377700352
+    m_Localized: CHARACTERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721007471689728
+    m_Localized: CHAPTERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721212120170496
+    m_Localized: Chapter 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721379623895040
+    m_Localized: (Prenatal Care)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722361464324096
+    m_Localized: Chapter 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722418066456576
+    m_Localized: (Birth Vaccines)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722881285390336
+    m_Localized: Chapter 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722932267155456
+    m_Localized: (Myths and Facts)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10723654803128320
+    m_Localized: Chapter 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10723726643167232
+    m_Localized: (Weeks 6, 10, and 14)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724233277341696
+    m_Localized: Chapter 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724848153919488
+    m_Localized: Complete Chapter 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724893162995712
+    m_Localized: to meet your baby!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10725953902477312
+    m_Localized: VIEW EPI CARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10726391091560448
+    m_Localized: QUIZ RESULTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10726851911352320
+    m_Localized: VIDEO GALLERY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10727790852440064
+    m_Localized: RESET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11264652629245952
+    m_Localized: BABY IDENTIFICATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265098039164928
+    m_Localized: 'ENTER BABY''S NAME:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265479506919424
+    m_Localized: 'Date of Birth:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265658268155904
+    m_Localized: 'Gender:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265772520996864
+    m_Localized: Boy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11266821277351936
+    m_Localized: CONFIRM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11267617876344832
+    m_Localized: DELAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11267666433802240
+    m_Localized: GIVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11271909236539392
+    m_Localized: COMPLETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11274062197948416
+    m_Localized: CHAPTER 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11274171639922688
+    m_Localized: CHAPTER 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11277717680685056
+    m_Localized: WEEKS 6, 10 AND 14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11386689507033088
+    m_Localized: PLEASE ENTER YOU BABY'S NAME BEFORE CONTINUING.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11387328291143680
+    m_Localized: TAP TO ADMINISTER VACCINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391329447444480
+    m_Localized: Nurse Ana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391455431753728
+    m_Localized: Active Now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391766095462400
+    m_Localized: SEND A MESSAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11392057343737856
+    m_Localized: MYTH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11392291348152320
+    m_Localized: FACT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11393225167994880
+    m_Localized: MYTHS AND FACTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11395239537016832
+    m_Localized: '- - - - - Myths or Facts - - - - -'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396003697262592
+    m_Localized: OBJECTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396270907981824
+    m_Localized: Extra Baby Clothes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396575007604736
+    m_Localized: Diapers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396619114905600
+    m_Localized: Milk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396834349809664
+    m_Localized: Comfort Toy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11403189445984256
+    m_Localized: DELAY THE VACCINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11403633073324032
+    m_Localized: GIVE THE VACCINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11404390258442240
+    m_Localized: DELAYED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11407020481314816
+    m_Localized: "Description\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11577961865805824
+    m_Localized: 4 WEEKS LATER...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11578617276137472
+    m_Localized: DELAY THE SECOND DOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11578835585466368
+    m_Localized: GO AHEAD WITH THE SECOND DOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11579208475869184
+    m_Localized: INCOMPLETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11585126374572032
+    m_Localized: DELAY THE THIRD DOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11585329198530560
+    m_Localized: GO AHEAD WITH THE THIRD DOSE.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11588425890922496
+    m_Localized: MMR VACCINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11588573945659392
+    m_Localized: CHAPTER 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11909564504735744
+    m_Localized: ON THE DAY OF THE NEXT APPOINTMENT...ON THE DAY OF THE NEXT APPOINTMENT...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12108312346361856
+    m_Localized: BLOOD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12108359905574912
+    m_Localized: INTESTINES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119111001440256
+    m_Localized: GREAT WORK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119167268028416
+    m_Localized: Before continuing the story, let's do a short quiz to test what
+      you have learned.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119897878036480
+    m_Localized: REPLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12676673740472320
+    m_Localized: Last Checkpoint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689635624615936
+    m_Localized: Terms and Conditions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689736900280320
+    m_Localized: Acceptance of Terms
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689961949855744
+    m_Localized: By selecting "I Agree", you acknowledge that you have read and understood
+      these Terms and Conditions and agree to follow them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690047824035840
+    m_Localized: Purpose of the Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690237595320320
+    m_Localized: ImmuniPlay is an educational game designed to provide information
+      about childhood immunization through interactive stories, mini-games, quizzes,
+      and educational scenarios.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690449344757760
+    m_Localized: Educational Disclaimer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690608606674944
+    m_Localized: 'The information in ImmuniPlay is for educational purposes only
+      and does not replace professional medical advice or treatment. Consult a healthcare
+      professional regarding your child''s vaccinations and health.
+
+
+      All characters
+      and events are fictional. Any resemblance to real persons or events is coincidental.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12691100510453760
+    m_Localized: I Agree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12691366009896960
+    m_Localized: Disagree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12693768314290176
+    m_Localized: I have read and agree to the Terms and Conditions.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12700498465128448
+    m_Localized: START
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12700550902317056
+    m_Localized: END
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

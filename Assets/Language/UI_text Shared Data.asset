@@ -1,0 +1,352 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI_text Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UI_text
+  m_TableCollectionNameGuidString: 5aa18dcaab423154cb316ee8fef7909a
+  m_Entries:
+  - m_Id: 48681035776000
+    m_Key: settings_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52364444188672
+    m_Key: music_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52428101140480
+    m_Key: Dialouge_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53043200016384
+    m_Key: Language_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53822770135040
+    m_Key: Start_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53887941230592
+    m_Key: Quit_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10720480377700352
+    m_Key: character_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721007471689728
+    m_Key: chapters_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721212120170496
+    m_Key: chapter1_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10721379623895040
+    m_Key: chapter1_subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722361464324096
+    m_Key: chapter2_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722418066456576
+    m_Key: chapter2_subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722881285390336
+    m_Key: chapter3_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722932267155456
+    m_Key: chapter3_subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10723654803128320
+    m_Key: chapter4_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10723726643167232
+    m_Key: chapter4_subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724233277341696
+    m_Key: chapter5_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724848153919488
+    m_Key: progress_txt1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10724893162995712
+    m_Key: progress_txt2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10725953902477312
+    m_Key: view_epi_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10726391091560448
+    m_Key: quiz_result_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10726851911352320
+    m_Key: video_gallery_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10727790852440064
+    m_Key: reset_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11264652629245952
+    m_Key: baby_identification_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265098039164928
+    m_Key: baby_identification_placeholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265479506919424
+    m_Key: dob
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265658268155904
+    m_Key: gender
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11265772520996864
+    m_Key: boy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11266821277351936
+    m_Key: confirm_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11267617876344832
+    m_Key: delay_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11267666433802240
+    m_Key: give_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11271909236539392
+    m_Key: complete_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11274062197948416
+    m_Key: ch3_intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11274171639922688
+    m_Key: ch4_intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11277717680685056
+    m_Key: ch4_intro_subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11386689507033088
+    m_Key: baby_identification_err
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11387328291143680
+    m_Key: tap_inject
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391329447444480
+    m_Key: nurse_ana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391455431753728
+    m_Key: msg_status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11391766095462400
+    m_Key: send_msg_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11392057343737856
+    m_Key: myth_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11392291348152320
+    m_Key: facts_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11393225167994880
+    m_Key: ch3_intro_subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11395239537016832
+    m_Key: msg_indicator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396003697262592
+    m_Key: bag_checlist_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396270907981824
+    m_Key: extra_clothes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396575007604736
+    m_Key: diapers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396619114905600
+    m_Key: milk_bottle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11396834349809664
+    m_Key: toy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11403185176182784
+    m_Key: New Entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11403189445984256
+    m_Key: delay_btn2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11403633073324032
+    m_Key: give_btn2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11404390258442240
+    m_Key: delayed_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11407020481314816
+    m_Key: description_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11577961865805824
+    m_Key: 4_weeks_later_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11578617276137472
+    m_Key: delay_btn3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11578835585466368
+    m_Key: give_btn3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11579208475869184
+    m_Key: incomplete_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11585126374572032
+    m_Key: delay_ btn4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11585329198530560
+    m_Key: give_btn4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11588425890922496
+    m_Key: ch5_intro_subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11588573945659392
+    m_Key: ch5_intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11909564504735744
+    m_Key: next_appointment_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12108312346361856
+    m_Key: blood_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12108359905574912
+    m_Key: intestines
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119111001440256
+    m_Key: great_work_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119167268028416
+    m_Key: quiz_desc_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12119897878036480
+    m_Key: replay_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12676673740472320
+    m_Key: last_checkpoint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689635624615936
+    m_Key: TOC_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689736900280320
+    m_Key: TOC_sub1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12689961949855744
+    m_Key: TOC_desc1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690047824035840
+    m_Key: TOC_sub2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690237595320320
+    m_Key: TOC_desc2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690449344757760
+    m_Key: TOC_sub3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12690608606674944
+    m_Key: TOC_desc3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12691100510453760
+    m_Key: agree_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12691366009896960
+    m_Key: disagree_btn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12693768314290176
+    m_Key: toc_checkbox
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12700498465128448
+    m_Key: start_lbl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12700550902317056
+    m_Key: end_lbl
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 7590075592812265705
+  references:
+    version: 2
+    RefIds:
+    - rid: 7590075592812265705
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1792982382936

@@ -1,0 +1,40 @@
+{
+    "miniGameID": "Chapter3MythFact",
+    "statements": [
+        {
+            "statement": "Vaccines can make us sick.",
+            "statementTagalog": "Nakakapagpasakit ang bakuna.",
+            "correctAnswer": "Myth",
+            "explanation": "Vaccines help our body fight serious diseases.",
+            "explanationTagalog": "Tinutulungan ng bakuna ang katawan na labanan ang malulubhang sakit."
+        },
+        {
+            "statement": "Babies need vaccines to protect them from diseases.",
+            "statementTagalog": "Kailangan ng mga sanggol ang bakuna para maprotektahan sa sakit.",
+            "correctAnswer": "Fact",
+            "explanation": "Vaccines protect babies from serious diseases.",
+            "explanationTagalog": "Pinoprotektahan ng bakuna ang mga sanggol sa malulubhang sakit."
+        },
+        {
+            "statement": "Healthy babies do not need vaccines.",
+            "statementTagalog": "Hindi kailangan ng bakuna ang malulusog na sanggol.",
+            "correctAnswer": "Myth",
+            "explanation": "Healthy babies can still get sick without vaccines.",
+            "explanationTagalog": "Maaari pa ring magkasakit ang malulusog na sanggol kahit walang bakuna."
+        },
+        {
+            "statement": "Vaccines can help protect others in the community.",
+            "statementTagalog": "Nakakatulong ang bakuna na protektahan ang ibang tao sa komunidad.",
+            "correctAnswer": "Fact",
+            "explanation": "Vaccines help reduce the spread of diseases.",
+            "explanationTagalog": "Nakakatulong ang bakuna na mabawasan ang pagkalat ng sakit."
+        },
+        {
+            "statement": "Healthy babies can skip their vaccines.",
+            "statementTagalog": "Puwedeng hindi na bakunahan ang malulusog na sanggol.",
+            "correctAnswer": "Myth",
+            "explanation": "Babies need vaccines on time for proper protection.",
+            "explanationTagalog": "Kailangan ng mga sanggol ang bakuna sa tamang oras para maprotektahan sila."
+        }
+    ]
+}

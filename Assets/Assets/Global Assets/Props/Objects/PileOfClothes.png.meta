@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 91390f51ff13e244d8e63b368aa63c98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3274774079022147552
+    second: Cute Bunny Baby Clothes Pile_0
+  - first:
+      213: 2432355173758740616
+    second: Cute Bunny Baby Clothes Pile_1
+  - first:
+      213: 6706032112532584610
+    second: Cute Bunny Baby Clothes Pile_2
+  - first:
+      213: 704755533920143549
+    second: Cute Bunny Baby Clothes Pile_3
+  - first:
+      213: -4712223525619405166
+    second: Cute Bunny Baby Clothes Pile_4
+  - first:
+      213: -5033313225943005719
+    second: Cute Bunny Baby Clothes Pile_5
+  - first:
+      213: -2553695220089670333
+    second: Cute Bunny Baby Clothes Pile_6
+  - first:
+      213: -7658477352865255594
+    second: Cute Bunny Baby Clothes Pile_7
+  - first:
+      213: 4821423922476367005
+    second: Cute Bunny Baby Clothes Pile_8
+  - first:
+      213: 7774285193806208435
+    second: Cute Bunny Baby Clothes Pile_9
+  - first:
+      213: 6196252775219469394
+    second: Cute Bunny Baby Clothes Pile_10
+  - first:
+      213: -526314031865738425
+    second: Cute Bunny Baby Clothes Pile_11
+  - first:
+      213: 386617174019761283
+    second: Cute Bunny Baby Clothes Pile_12
+  - first:
+      213: 7209326241607478908
+    second: Cute Bunny Baby Clothes Pile_13
+  - first:
+      213: -8994529161806100842
+    second: Cute Bunny Baby Clothes Pile_14
+  - first:
+      213: -8490963960420730145
+    second: Cute Bunny Baby Clothes Pile_15
+  - first:
+      213: -8056635714942741924
+    second: Cute Bunny Baby Clothes Pile_16
+  - first:
+      213: -727195364602794929
+    second: Cute Bunny Baby Clothes Pile_17
+  - first:
+      213: 7365155896845160272
+    second: Cute Bunny Baby Clothes Pile_18
+  - first:
+      213: 8128200945785121225
+    second: Cute Bunny Baby Clothes Pile_19
+  - first:
+      213: 6774169408558431623
+    second: Cute Bunny Baby Clothes Pile_20
+  - first:
+      213: -5814556011953794758
+    second: Cute Bunny Baby Clothes Pile_21
+  - first:
+      213: 8000838992865286911
+    second: Cute Bunny Baby Clothes Pile_22
+  - first:
+      213: -3523494094048913272
+    second: Cute Bunny Baby Clothes Pile_23
+  - first:
+      213: 3135757978652732197
+    second: Cute Bunny Baby Clothes Pile_24
+  - first:
+      213: -4592491106554200356
+    second: Cute Bunny Baby Clothes Pile_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_0
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 842
+        width: 213
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0285a3c535aad82d0800000000000000
+      internalID: -3274774079022147552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_1
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 933
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8882973b42671c120800000000000000
+      internalID: 2432355173758740616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_2
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 839
+        width: 99
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8fddf1dac901d50800000000000000
+      internalID: 6706032112532584610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_3
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 909
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db80dc49c6bc7c900800000000000000
+      internalID: 704755533920143549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_4
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 919
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e673d7ba1da9eb0800000000000000
+      internalID: -4712223525619405166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_5
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 845
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e54464e944162ab0800000000000000
+      internalID: -5033313225943005719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_6
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 863
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34531f53ab37f8cd0800000000000000
+      internalID: -2553695220089670333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_7
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 865
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fa7168c6f97b590800000000000000
+      internalID: -7658477352865255594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_8
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 830
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c36c2338329e240800000000000000
+      internalID: 4821423922476367005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_9
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 829
+        width: 73
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdd56f913fc3eb60800000000000000
+      internalID: 7774285193806208435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_10
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 885
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c1c75e1138df550800000000000000
+      internalID: 6196252775219469394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_11
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 838
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bc6523d2822b8f0800000000000000
+      internalID: -526314031865738425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 846
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3846389754a8d5500800000000000000
+      internalID: 386617174019761283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_13
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 843
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e6ae4250cac0460800000000000000
+      internalID: 7209326241607478908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_14
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 25
+        width: 1481
+        height: 807
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696c7a4e1630d2380800000000000000
+      internalID: -8994529161806100842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_15
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 813
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda7a7ad3490a2a80800000000000000
+      internalID: -8490963960420730145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_16
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 831
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52dc1ec084113090800000000000000
+      internalID: -8056635714942741924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_17
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 831
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c2a823bab78e5f0800000000000000
+      internalID: -727195364602794929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_18
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 811
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f44d2144a463660800000000000000
+      internalID: 7365155896845160272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_19
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 621
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c92484f1bb2dc070800000000000000
+      internalID: 8128200945785121225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_20
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 567
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d717d9f2fa20e50800000000000000
+      internalID: 6774169408558431623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_21
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 482
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31d1ec2d1c8e4fa0800000000000000
+      internalID: -5814556011953794758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_22
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 479
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa54da7ca0b80f60800000000000000
+      internalID: 8000838992865286911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_23
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 455
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888170c2ac80a1fc0800000000000000
+      internalID: -3523494094048913272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_24
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 445
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b61338443748b20800000000000000
+      internalID: 3135757978652732197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cute Bunny Baby Clothes Pile_25
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 232
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde32bfaba13440c0800000000000000
+      internalID: -4592491106554200356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cute Bunny Baby Clothes Pile_0: -3274774079022147552
+      Cute Bunny Baby Clothes Pile_1: 2432355173758740616
+      Cute Bunny Baby Clothes Pile_10: 6196252775219469394
+      Cute Bunny Baby Clothes Pile_11: -526314031865738425
+      Cute Bunny Baby Clothes Pile_12: 386617174019761283
+      Cute Bunny Baby Clothes Pile_13: 7209326241607478908
+      Cute Bunny Baby Clothes Pile_14: -8994529161806100842
+      Cute Bunny Baby Clothes Pile_15: -8490963960420730145
+      Cute Bunny Baby Clothes Pile_16: -8056635714942741924
+      Cute Bunny Baby Clothes Pile_17: -727195364602794929
+      Cute Bunny Baby Clothes Pile_18: 7365155896845160272
+      Cute Bunny Baby Clothes Pile_19: 8128200945785121225
+      Cute Bunny Baby Clothes Pile_2: 6706032112532584610
+      Cute Bunny Baby Clothes Pile_20: 6774169408558431623
+      Cute Bunny Baby Clothes Pile_21: -5814556011953794758
+      Cute Bunny Baby Clothes Pile_22: 8000838992865286911
+      Cute Bunny Baby Clothes Pile_23: -3523494094048913272
+      Cute Bunny Baby Clothes Pile_24: 3135757978652732197
+      Cute Bunny Baby Clothes Pile_25: -4592491106554200356
+      Cute Bunny Baby Clothes Pile_3: 704755533920143549
+      Cute Bunny Baby Clothes Pile_4: -4712223525619405166
+      Cute Bunny Baby Clothes Pile_5: -5033313225943005719
+      Cute Bunny Baby Clothes Pile_6: -2553695220089670333
+      Cute Bunny Baby Clothes Pile_7: -7658477352865255594
+      Cute Bunny Baby Clothes Pile_8: 4821423922476367005
+      Cute Bunny Baby Clothes Pile_9: 7774285193806208435
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

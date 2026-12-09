@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Filipino (Philippines) (fil-PH)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Assets-Filipino (Philippines) (fil-PH)
+  m_GUID: 0bb190466637067448f8db11d4f3e3ec
+  m_SerializeEntries:
+  - m_GUID: 0d5d3d8f0cf87ee43a75ce2b5405f5df
+    m_Address: Page2
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3dee24eefe01f2a47a0b5373c1fdcf47
+    m_Address: Page6
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48ac84ddf4e650a4fb824c4737da58a5
+    m_Address: Page2
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e2b681564c55414ab6066c5738ba153
+    m_Address: Page2
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7175e67db14db9d4aa2f060be9a0fc80
+    m_Address: Page5
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7eb2767feb1fa8947a0e02757b0b9e41
+    m_Address: Page4
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87852b0cd92fe9e42871ce6a642a7d3a
+    m_Address: Page3
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c59cc75c653f444cab164d584250898
+    m_Address: Incomplete Vaccination, Incomplete Protection
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 961600434359a544c809a59e39d92019
+    m_Address: EPI_Card_Final_tagalog
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ddfbe8fdbfbec64ca82f34d232b7fdf
+    m_Address: Page5
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a27c8ebbbb940a544bb5a87142130e8a
+    m_Address: Page4
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb8c25f2bbb8dc3418d3e226ed2c03c2
+    m_Address: Binabati Ka! Masayang Pamilya, Ligtas na Anak
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c94f49102e95c7e42a09306c780b4e4a
+    m_Address: Page1
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9f16d50e94d40d48af9ef2e52aa1dba
+    m_Address: Page1
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d92e1007578831a45a6cd7f6dc010b98
+    m_Address: Page1
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f200053976213d7488990f80cb87b769
+    m_Address: Page3
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fefc802cb7742b34fb8d2d771f73b26e
+    m_Address: Page3
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-fil-PH
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 66f24889c70937f4b9f62cb7b6bbb876, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 8bd35eb7b50744b468a5b73d0d615dd1, type: 2}
+    - {fileID: 11400000, guid: 4c21361d9da098d4182b275785ef0752, type: 2}
+    - {fileID: 11400000, guid: 7b36a9ceed2e0f44ebe7dd05b23905ba, type: 2}
